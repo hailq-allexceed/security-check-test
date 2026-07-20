@@ -1,0 +1,172 @@
+rules:
+  - id: node_sqli_injection
+    patterns:
+      - pattern-either:
+          - pattern-inside: |
+              require('sql-client')
+              ...
+          - pattern-inside: |
+              require('mysql')
+              ...
+          - pattern-inside: |
+              require('pg')
+              ...
+          - pattern-inside: |
+              require('mssql')
+              ...
+          - pattern-inside: |
+              require('oracledb')
+              ...
+      - pattern-either:
+          - pattern: $CON.query(<... $REQ.$QUERY.$VAR ...>, ...)
+          - pattern: $CON.query(<... $REQ.$QUERY ...>, ...)
+          - pattern: |
+              $SQL = <... $REQ.$QUERY.$VAR ...>;
+              ...
+              $CON.query(<... $SQL ...>, ...)
+          - pattern: |
+              $SQL = <... $REQ.$QUERY ...>;
+              ...
+              $CON.query(<... $SQL ...>, ...)
+          - pattern: |
+              $INP = <... $REQ.$QUERY.$VAR ...>;
+              ...
+              $SQL = <... $INP ...>;
+              ...
+              $CON.query(<... $SQL ...>, ...)
+          - pattern: |
+              $INP = <... $REQ.$QUERY ...>;
+              ...
+              $SQL = <... $INP ...>;
+              ...
+              $CON.query(<... $SQL ...>, ...)
+    message: Untrusted input concatinated with raw SQL query can result in SQL Injection.
+    languages: [javascript]
+    severity: ERROR
+    metadata:
+      owasp-web: a1
+      cwe: cwe-89
+      source: ajinabraham.njsscan.database.sql_injection.node_sqli_injection
+
+  - id: node_ssrf
+    patterns:
+      - pattern-either:
+          - pattern-inside: |
+              require('request')
+              ...
+          - pattern-inside: |
+              require('axios')
+              ...
+          - pattern-inside: |
+              require('needle')
+              ...
+          - pattern-inside: |
+              require('bent')
+              ...
+          - pattern-inside: |
+              require('urllib')
+              ...
+          - pattern-inside: |
+              require('net')
+              ...
+          - pattern-inside: |
+              require('https')
+              ...
+          - pattern-inside: |
+              require('superagent')
+              ...
+          - pattern-inside: |
+              require('got')
+              ...
+      - pattern-either:
+          - pattern-inside: function ($REQ, $RES, ...) {...}
+          - pattern-inside: function $FUNC($REQ, $RES, ...) {...}
+          - pattern-inside: $X = function $FUNC($REQ, $RES, ...) {...}
+          - pattern-inside: var $X = function $FUNC($REQ, $RES, ...) {...};
+          - pattern-inside: $APP.$METHOD(..., function $FUNC($REQ, $RES, ...) {...})
+      - pattern-either:
+          - pattern: $PKG.get(<... $REQ.$VAR ...>, ...)
+          - pattern: $PKG.get(<... $REQ.$VAR.$FOO ...>, ...)
+          - pattern: $PKG.post(<... $REQ.$VAR ...>, ...)
+          - pattern: $PKG.post(<... $REQ.$VAR.$FOO ...>, ...)
+          - pattern: $PKG.put(<... $REQ.$VAR ...>, ...)
+          - pattern: $PKG.put(<... $REQ.$VAR.$FOO ...>, ...)
+          - pattern: needle("=~/^[get|post|put]+$/i", <... $REQ.$VAR.$FOO ...>, ...)
+          - pattern: needle("=~/^[get|post|put]+$/i", <... $REQ.$VAR ...>, ...)
+          - pattern: request(<... $REQ.$VAR ...>, ...)
+          - pattern: request(<... $REQ.$VAR.$FOO ...>, ...)
+          - pattern: $PKG.request(<... $REQ.$VAR ...>, ...)
+          - pattern: $PKG.request(<... $REQ.$VAR.$FOO ...>, ...)
+          - pattern: getJSON(<... $REQ.$VAR ...>, ...)
+          - pattern: getJSON(<... $REQ.$VAR.$FOO ...>, ...)
+          - pattern: getBuffer(<... $REQ.$VAR ...>, ...)
+          - pattern: getBuffer(<... $REQ.$VAR.$FOO ...>, ...)
+          - pattern: fetch(<... $REQ.$VAR ...>, ...)
+          - pattern: fetch(<... $REQ.$VAR.$FOO ...>, ...)
+          - pattern: $SOCKET.connect($PORT, <... $REQ.$VAR ...>, ...)
+          - pattern: $SOCKET.connect($PORT, <... $REQ.$VAR.$FOO ...>, ...)
+          - pattern: "$PKG.get(..., {host: <... $REQ.$VAR ...>}, ...)"
+          - pattern: "$PKG.get(..., {host: <... $REQ.$VAR.$FOO ...>}, ...)"
+          - pattern: "$PKG.get(..., {hostname: <... $REQ.$VAR ...>}, ...)"
+          - pattern: "$PKG.get(..., {hostname: <... $REQ.$VAR.$FOO ...>}, ...)"
+          - pattern: |
+              $INP = <... $REQ.$VAR ...>;
+              ...
+              $PKG.get(<... $INP ...>, ...)
+          - pattern: |
+              $INP = <... $REQ.$VAR.$FOO ...>;
+              ...
+              $PKG.get(<... $INP ...>, ...)
+          - pattern: |
+              $INP = <... $REQ.$VAR ...>;
+              ...
+              $PKG.post(<... $INP ...>, ...)
+          - pattern: |
+              $INP = <... $REQ.$VAR.$FOO ...>;
+              ...
+              $PKG.post(<... $INP ...>, ...)
+    message: User controlled URL in http client libraries can result in Server Side Request Forgery (SSRF).
+    languages: [javascript]
+    severity: ERROR
+    metadata:
+      owasp-web: a1
+      cwe: cwe-918
+      source: ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf
+
+  - id: node_secret
+    patterns:
+      - pattern-not: $X = ''
+      - pattern-not: $OBJ[$X] = ''
+      - pattern-not: $OBJ.$X = ''
+      - pattern-not: $OBJ($X, '')
+      - pattern-either:
+          - pattern: $X = '...'
+          - pattern: $Y($X, '...')
+      - metavariable-regex:
+          metavariable: $X
+          regex: (?i:.*secret)
+    message: A hardcoded secret is identified. Store it properly in an environment variable.
+    languages: [javascript]
+    severity: ERROR
+    metadata:
+      owasp-web: a3
+      cwe: cwe-798
+      source: ajinabraham.njsscan.generic.hardcoded_secrets.node_secret
+
+  - id: node_password
+    patterns:
+      - pattern-not: $X = ''
+      - pattern-not: $OBJ[$X] = ''
+      - pattern-not: $OBJ.$X = ''
+      - pattern-either:
+          - pattern: $X = '...'
+      - metavariable-regex:
+          metavariable: $X
+          regex: (?i:.*pass.*)
+    message: A hardcoded password in plain text is identified. Store it properly in an environment variable.
+    languages: [javascript]
+    severity: ERROR
+    metadata:
+      owasp-web: a3
+      cwe: cwe-798
+      source: ajinabraham.njsscan.generic.hardcoded_secrets.node_password

@@ -1,0 +1,12 @@
+{
+  "name": "semgrep-test-repo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static test fixtures for Semgrep SAST detection test cases TC64-TC73",
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.10.0"
+  }
+}
