@@ -1,0 +1,5 @@
+Custom License
+
+This software may only be used internally within Example Company and its
+wholly-owned subsidiaries. Redistribution outside the company is prohibited
+without prior written consent.

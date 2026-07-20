@@ -1,0 +1,204 @@
+[
+  {
+    "package": "pkg-mit",
+    "declaredLicense": "MIT",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "Baseline case: valid SPDX id in package.json, matching LICENSE file. Expected: MIT."
+  },
+  {
+    "package": "pkg-apache",
+    "declaredLicense": "Apache-2.0",
+    "files": [
+      "LICENSE",
+      "NOTICE"
+    ],
+    "note": "Apache-2.0 with a NOTICE file present alongside LICENSE. Expected: Apache-2.0."
+  },
+  {
+    "package": "pkg-bsd-2-clause",
+    "declaredLicense": "BSD-2-Clause",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "Expected: BSD-2-Clause."
+  },
+  {
+    "package": "pkg-bsd-3-clause",
+    "declaredLicense": "BSD-3-Clause",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "Expected: BSD-3-Clause. Tests that scanners distinguish it from BSD-2-Clause (extra non-endorsement clause)."
+  },
+  {
+    "package": "pkg-isc",
+    "declaredLicense": "ISC",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "Expected: ISC. Commonly confused with MIT by naive scanners since both are short permissive texts."
+  },
+  {
+    "package": "pkg-gpl",
+    "declaredLicense": "GPL-3.0-only",
+    "files": [
+      "COPYING"
+    ],
+    "note": "Copyleft license stored in COPYING instead of LICENSE. Expected: GPL-3.0-only."
+  },
+  {
+    "package": "pkg-lgpl",
+    "declaredLicense": "LGPL-3.0-only",
+    "files": [
+      "COPYING",
+      "COPYING.LESSER"
+    ],
+    "note": "Expected: LGPL-3.0-only."
+  },
+  {
+    "package": "pkg-agpl",
+    "declaredLicense": "AGPL-3.0-only",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "Expected: AGPL-3.0-only. Network-copyleft; commonly flagged by policy engines even when GPL-3.0 is allowed."
+  },
+  {
+    "package": "pkg-mpl",
+    "declaredLicense": "MPL-2.0",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "Expected: MPL-2.0. Weak/file-level copyleft."
+  },
+  {
+    "package": "pkg-cc0",
+    "declaredLicense": "CC0-1.0",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "Expected: CC0-1.0 (public-domain dedication, not OSI-approved \"license\" per se)."
+  },
+  {
+    "package": "pkg-wtfpl",
+    "declaredLicense": "WTFPL",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "Expected: WTFPL. Tests handling of profanity/informal license text some scanners mishandle."
+  },
+  {
+    "package": "pkg-unlicense-spdx",
+    "declaredLicense": "Unlicense",
+    "files": [
+      "LICENSE",
+      "UNLICENSE"
+    ],
+    "note": "The real SPDX \"Unlicense\" (public domain). Deliberately name-confusable with npm's \"UNLICENSED\" marker (see pkg-unlicensed) — tests whether scanners conflate the two."
+  },
+  {
+    "package": "pkg-unlicensed",
+    "declaredLicense": "UNLICENSED",
+    "files": [],
+    "note": "npm's \"UNLICENSED\" is not an SPDX id — it means \"all rights reserved / not licensed for reuse\". No LICENSE file on purpose. Expected: proprietary/no-license, NOT the public-domain Unlicense."
+  },
+  {
+    "package": "pkg-no-license",
+    "declaredLicense": null,
+    "files": [],
+    "note": "No license field, no LICENSE file, no mention anywhere. Expected: NOASSERTION / unknown."
+  },
+  {
+    "package": "pkg-license-in-readme",
+    "declaredLicense": null,
+    "files": [
+      "README.md"
+    ],
+    "note": "License is only asserted in prose inside README.md, not in package.json or a LICENSE file. Expected: MIT if the scanner does full-text/README scanning, NOASSERTION if it only reads package metadata + LICENSE files."
+  },
+  {
+    "package": "pkg-see-license",
+    "declaredLicense": "SEE LICENSE IN LICENSE.txt",
+    "files": [
+      "LICENSE.txt"
+    ],
+    "note": "npm \"SEE LICENSE IN <file>\" convention pointing at a fully custom, non-SPDX license text. Expected: custom/unmatched license, scanner should surface the referenced file."
+  },
+  {
+    "package": "pkg-license-object",
+    "declaredLicense": {
+      "type": "MIT",
+      "url": "https://opensource.org/licenses/MIT"
+    },
+    "files": [
+      "LICENSE"
+    ],
+    "note": "Deprecated (pre-npm 2.x era) `license` object form instead of an SPDX string. Expected: MIT, if the scanner still supports the legacy shape."
+  },
+  {
+    "package": "pkg-licenses-array",
+    "declaredLicense": [
+      {
+        "type": "MIT",
+        "url": "https://opensource.org/licenses/MIT"
+      },
+      {
+        "type": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "files": [
+      "LICENSE-MIT",
+      "LICENSE-APACHE"
+    ],
+    "note": "Deprecated plural `licenses` array form (dual license). Expected: MIT OR Apache-2.0, if legacy shape is supported."
+  },
+  {
+    "package": "pkg-commercial",
+    "declaredLicense": "Commercial",
+    "files": [],
+    "note": "\"Commercial\" is not an SPDX identifier. Expected: unknown/non-SPDX, commonly bucketed as proprietary by policy engines."
+  },
+  {
+    "package": "pkg-proprietary",
+    "declaredLicense": "Proprietary",
+    "files": [],
+    "note": "Same as pkg-commercial but with the more common \"Proprietary\" string. Expected: unknown/non-SPDX."
+  },
+  {
+    "package": "pkg-dual-or",
+    "declaredLicense": "(MIT OR Apache-2.0)",
+    "files": [
+      "LICENSE-MIT",
+      "LICENSE-APACHE"
+    ],
+    "note": "Valid SPDX license expression, disjunctive dual license. Expected: MIT OR Apache-2.0 (consumer picks either)."
+  },
+  {
+    "package": "pkg-dual-and",
+    "declaredLicense": "(MIT AND Apache-2.0)",
+    "files": [
+      "LICENSE-MIT",
+      "LICENSE-APACHE"
+    ],
+    "note": "Valid SPDX license expression, conjunctive dual license (both apply, e.g. different files under different licenses). Expected: MIT AND Apache-2.0."
+  },
+  {
+    "package": "pkg-nonstandard-spdx",
+    "declaredLicense": "Apache 2.0",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "\"Apache 2.0\" (space, no version-dash) is an invalid SPDX expression — the correct id is \"Apache-2.0\". LICENSE file content is the real, correct Apache-2.0 text. Expected: metadata field fails strict SPDX validation even though the bundled LICENSE file is unambiguous; tests whether the scanner falls back to file-content detection."
+  },
+  {
+    "package": "pkg-mismatched",
+    "declaredLicense": "MIT",
+    "files": [
+      "LICENSE"
+    ],
+    "note": "Deliberate conflict: package.json declares MIT but the LICENSE file is the full text of Apache-2.0. Expected: a good scanner should flag a metadata/file-content mismatch instead of trusting either source blindly."
+  }
+]

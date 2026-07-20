@@ -1,0 +1,206 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      pkg-agpl:
+        specifier: file:../packages/pkg-agpl
+        version: file:../packages/pkg-agpl
+      pkg-apache:
+        specifier: file:../packages/pkg-apache
+        version: file:../packages/pkg-apache
+      pkg-bsd-2-clause:
+        specifier: file:../packages/pkg-bsd-2-clause
+        version: file:../packages/pkg-bsd-2-clause
+      pkg-bsd-3-clause:
+        specifier: file:../packages/pkg-bsd-3-clause
+        version: file:../packages/pkg-bsd-3-clause
+      pkg-cc0:
+        specifier: file:../packages/pkg-cc0
+        version: file:../packages/pkg-cc0
+      pkg-commercial:
+        specifier: file:../packages/pkg-commercial
+        version: file:../packages/pkg-commercial
+      pkg-dual-and:
+        specifier: file:../packages/pkg-dual-and
+        version: file:../packages/pkg-dual-and
+      pkg-dual-or:
+        specifier: file:../packages/pkg-dual-or
+        version: file:../packages/pkg-dual-or
+      pkg-gpl:
+        specifier: file:../packages/pkg-gpl
+        version: file:../packages/pkg-gpl
+      pkg-isc:
+        specifier: file:../packages/pkg-isc
+        version: file:../packages/pkg-isc
+      pkg-lgpl:
+        specifier: file:../packages/pkg-lgpl
+        version: file:../packages/pkg-lgpl
+      pkg-license-in-readme:
+        specifier: file:../packages/pkg-license-in-readme
+        version: file:../packages/pkg-license-in-readme
+      pkg-license-object:
+        specifier: file:../packages/pkg-license-object
+        version: file:../packages/pkg-license-object
+      pkg-licenses-array:
+        specifier: file:../packages/pkg-licenses-array
+        version: file:../packages/pkg-licenses-array
+      pkg-mismatched:
+        specifier: file:../packages/pkg-mismatched
+        version: file:../packages/pkg-mismatched
+      pkg-mit:
+        specifier: file:../packages/pkg-mit
+        version: file:../packages/pkg-mit
+      pkg-mpl:
+        specifier: file:../packages/pkg-mpl
+        version: file:../packages/pkg-mpl
+      pkg-no-license:
+        specifier: file:../packages/pkg-no-license
+        version: file:../packages/pkg-no-license
+      pkg-nonstandard-spdx:
+        specifier: file:../packages/pkg-nonstandard-spdx
+        version: file:../packages/pkg-nonstandard-spdx
+      pkg-proprietary:
+        specifier: file:../packages/pkg-proprietary
+        version: file:../packages/pkg-proprietary
+      pkg-see-license:
+        specifier: file:../packages/pkg-see-license
+        version: file:../packages/pkg-see-license
+      pkg-unlicense-spdx:
+        specifier: file:../packages/pkg-unlicense-spdx
+        version: file:../packages/pkg-unlicense-spdx
+      pkg-unlicensed:
+        specifier: file:../packages/pkg-unlicensed
+        version: file:../packages/pkg-unlicensed
+      pkg-wtfpl:
+        specifier: file:../packages/pkg-wtfpl
+        version: file:../packages/pkg-wtfpl
+
+packages:
+
+  pkg-agpl@file:../packages/pkg-agpl:
+    resolution: {directory: ../packages/pkg-agpl, type: directory}
+
+  pkg-apache@file:../packages/pkg-apache:
+    resolution: {directory: ../packages/pkg-apache, type: directory}
+
+  pkg-bsd-2-clause@file:../packages/pkg-bsd-2-clause:
+    resolution: {directory: ../packages/pkg-bsd-2-clause, type: directory}
+
+  pkg-bsd-3-clause@file:../packages/pkg-bsd-3-clause:
+    resolution: {directory: ../packages/pkg-bsd-3-clause, type: directory}
+
+  pkg-cc0@file:../packages/pkg-cc0:
+    resolution: {directory: ../packages/pkg-cc0, type: directory}
+
+  pkg-commercial@file:../packages/pkg-commercial:
+    resolution: {directory: ../packages/pkg-commercial, type: directory}
+
+  pkg-dual-and@file:../packages/pkg-dual-and:
+    resolution: {directory: ../packages/pkg-dual-and, type: directory}
+
+  pkg-dual-or@file:../packages/pkg-dual-or:
+    resolution: {directory: ../packages/pkg-dual-or, type: directory}
+
+  pkg-gpl@file:../packages/pkg-gpl:
+    resolution: {directory: ../packages/pkg-gpl, type: directory}
+
+  pkg-isc@file:../packages/pkg-isc:
+    resolution: {directory: ../packages/pkg-isc, type: directory}
+
+  pkg-lgpl@file:../packages/pkg-lgpl:
+    resolution: {directory: ../packages/pkg-lgpl, type: directory}
+
+  pkg-license-in-readme@file:../packages/pkg-license-in-readme:
+    resolution: {directory: ../packages/pkg-license-in-readme, type: directory}
+
+  pkg-license-object@file:../packages/pkg-license-object:
+    resolution: {directory: ../packages/pkg-license-object, type: directory}
+
+  pkg-licenses-array@file:../packages/pkg-licenses-array:
+    resolution: {directory: ../packages/pkg-licenses-array, type: directory}
+
+  pkg-mismatched@file:../packages/pkg-mismatched:
+    resolution: {directory: ../packages/pkg-mismatched, type: directory}
+
+  pkg-mit@file:../packages/pkg-mit:
+    resolution: {directory: ../packages/pkg-mit, type: directory}
+
+  pkg-mpl@file:../packages/pkg-mpl:
+    resolution: {directory: ../packages/pkg-mpl, type: directory}
+
+  pkg-no-license@file:../packages/pkg-no-license:
+    resolution: {directory: ../packages/pkg-no-license, type: directory}
+
+  pkg-nonstandard-spdx@file:../packages/pkg-nonstandard-spdx:
+    resolution: {directory: ../packages/pkg-nonstandard-spdx, type: directory}
+
+  pkg-proprietary@file:../packages/pkg-proprietary:
+    resolution: {directory: ../packages/pkg-proprietary, type: directory}
+
+  pkg-see-license@file:../packages/pkg-see-license:
+    resolution: {directory: ../packages/pkg-see-license, type: directory}
+
+  pkg-unlicense-spdx@file:../packages/pkg-unlicense-spdx:
+    resolution: {directory: ../packages/pkg-unlicense-spdx, type: directory}
+
+  pkg-unlicensed@file:../packages/pkg-unlicensed:
+    resolution: {directory: ../packages/pkg-unlicensed, type: directory}
+
+  pkg-wtfpl@file:../packages/pkg-wtfpl:
+    resolution: {directory: ../packages/pkg-wtfpl, type: directory}
+
+snapshots:
+
+  pkg-agpl@file:../packages/pkg-agpl: {}
+
+  pkg-apache@file:../packages/pkg-apache: {}
+
+  pkg-bsd-2-clause@file:../packages/pkg-bsd-2-clause: {}
+
+  pkg-bsd-3-clause@file:../packages/pkg-bsd-3-clause: {}
+
+  pkg-cc0@file:../packages/pkg-cc0: {}
+
+  pkg-commercial@file:../packages/pkg-commercial: {}
+
+  pkg-dual-and@file:../packages/pkg-dual-and: {}
+
+  pkg-dual-or@file:../packages/pkg-dual-or: {}
+
+  pkg-gpl@file:../packages/pkg-gpl: {}
+
+  pkg-isc@file:../packages/pkg-isc: {}
+
+  pkg-lgpl@file:../packages/pkg-lgpl: {}
+
+  pkg-license-in-readme@file:../packages/pkg-license-in-readme: {}
+
+  pkg-license-object@file:../packages/pkg-license-object: {}
+
+  pkg-licenses-array@file:../packages/pkg-licenses-array: {}
+
+  pkg-mismatched@file:../packages/pkg-mismatched: {}
+
+  pkg-mit@file:../packages/pkg-mit: {}
+
+  pkg-mpl@file:../packages/pkg-mpl: {}
+
+  pkg-no-license@file:../packages/pkg-no-license: {}
+
+  pkg-nonstandard-spdx@file:../packages/pkg-nonstandard-spdx: {}
+
+  pkg-proprietary@file:../packages/pkg-proprietary: {}
+
+  pkg-see-license@file:../packages/pkg-see-license: {}
+
+  pkg-unlicense-spdx@file:../packages/pkg-unlicense-spdx: {}
+
+  pkg-unlicensed@file:../packages/pkg-unlicensed: {}
+
+  pkg-wtfpl@file:../packages/pkg-wtfpl: {}

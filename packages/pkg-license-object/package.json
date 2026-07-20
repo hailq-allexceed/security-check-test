@@ -1,0 +1,10 @@
+{
+  "name": "pkg-license-object",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "license": {
+    "type": "MIT",
+    "url": "https://opensource.org/licenses/MIT"
+  }
+}

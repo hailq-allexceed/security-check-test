@@ -1,0 +1,7 @@
+{
+  "name": "pkg-dual-and",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "license": "(MIT AND Apache-2.0)"
+}

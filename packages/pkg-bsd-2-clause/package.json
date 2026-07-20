@@ -1,0 +1,7 @@
+{
+  "name": "pkg-bsd-2-clause",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "license": "BSD-2-Clause"
+}

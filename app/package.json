@@ -1,0 +1,32 @@
+{
+  "name": "license-test-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Consumer app that installs every fixture package as a file: dependency, so license scanners see them under node_modules exactly as if installed from the registry.",
+  "dependencies": {
+    "pkg-mit": "file:../packages/pkg-mit",
+    "pkg-apache": "file:../packages/pkg-apache",
+    "pkg-bsd-2-clause": "file:../packages/pkg-bsd-2-clause",
+    "pkg-bsd-3-clause": "file:../packages/pkg-bsd-3-clause",
+    "pkg-isc": "file:../packages/pkg-isc",
+    "pkg-gpl": "file:../packages/pkg-gpl",
+    "pkg-lgpl": "file:../packages/pkg-lgpl",
+    "pkg-agpl": "file:../packages/pkg-agpl",
+    "pkg-mpl": "file:../packages/pkg-mpl",
+    "pkg-cc0": "file:../packages/pkg-cc0",
+    "pkg-wtfpl": "file:../packages/pkg-wtfpl",
+    "pkg-unlicense-spdx": "file:../packages/pkg-unlicense-spdx",
+    "pkg-unlicensed": "file:../packages/pkg-unlicensed",
+    "pkg-no-license": "file:../packages/pkg-no-license",
+    "pkg-license-in-readme": "file:../packages/pkg-license-in-readme",
+    "pkg-see-license": "file:../packages/pkg-see-license",
+    "pkg-license-object": "file:../packages/pkg-license-object",
+    "pkg-licenses-array": "file:../packages/pkg-licenses-array",
+    "pkg-commercial": "file:../packages/pkg-commercial",
+    "pkg-proprietary": "file:../packages/pkg-proprietary",
+    "pkg-dual-or": "file:../packages/pkg-dual-or",
+    "pkg-dual-and": "file:../packages/pkg-dual-and",
+    "pkg-nonstandard-spdx": "file:../packages/pkg-nonstandard-spdx",
+    "pkg-mismatched": "file:../packages/pkg-mismatched"
+  }
+}

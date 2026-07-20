@@ -1,0 +1,16 @@
+{
+  "name": "pkg-licenses-array",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "licenses": [
+    {
+      "type": "MIT",
+      "url": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "type": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+  ]
+}

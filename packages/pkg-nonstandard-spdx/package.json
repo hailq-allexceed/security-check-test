@@ -1,0 +1,7 @@
+{
+  "name": "pkg-nonstandard-spdx",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "license": "Apache 2.0"
+}
