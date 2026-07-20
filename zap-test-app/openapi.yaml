@@ -1,0 +1,20 @@
+openapi: 3.0.0
+info:
+  title: ZAP Test App — Internal API
+  version: 1.0.0
+paths:
+  /api/internal/reports:
+    post:
+      summary: Generate an internal report (not linked from any HTML page)
+      responses:
+        "200":
+          description: Report generated
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  id:
+                    type: integer

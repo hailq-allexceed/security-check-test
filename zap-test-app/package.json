@@ -1,0 +1,15 @@
+{
+  "name": "zap-test-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runnable Express app with intentional vulnerabilities, for ZAP DAST test cases TC82-TC90",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cookie-parser": "^1.4.6",
+    "sqlite3": "^5.1.7"
+  }
+}
