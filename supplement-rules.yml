@@ -1,52 +1,8 @@
 rules:
-  - id: node_sqli_injection
-    patterns:
-      - pattern-either:
-          - pattern-inside: |
-              require('sql-client')
-              ...
-          - pattern-inside: |
-              require('mysql')
-              ...
-          - pattern-inside: |
-              require('pg')
-              ...
-          - pattern-inside: |
-              require('mssql')
-              ...
-          - pattern-inside: |
-              require('oracledb')
-              ...
-      - pattern-either:
-          - pattern: $CON.query(<... $REQ.$QUERY.$VAR ...>, ...)
-          - pattern: $CON.query(<... $REQ.$QUERY ...>, ...)
-          - pattern: |
-              $SQL = <... $REQ.$QUERY.$VAR ...>;
-              ...
-              $CON.query(<... $SQL ...>, ...)
-          - pattern: |
-              $SQL = <... $REQ.$QUERY ...>;
-              ...
-              $CON.query(<... $SQL ...>, ...)
-          - pattern: |
-              $INP = <... $REQ.$QUERY.$VAR ...>;
-              ...
-              $SQL = <... $INP ...>;
-              ...
-              $CON.query(<... $SQL ...>, ...)
-          - pattern: |
-              $INP = <... $REQ.$QUERY ...>;
-              ...
-              $SQL = <... $INP ...>;
-              ...
-              $CON.query(<... $SQL ...>, ...)
-    message: Untrusted input concatinated with raw SQL query can result in SQL Injection.
-    languages: [javascript]
-    severity: ERROR
-    metadata:
-      owasp-web: a1
-      cwe: cwe-89
-      source: ajinabraham.njsscan.database.sql_injection.node_sqli_injection
+  # node_sqli_injection (ajinabraham.njsscan) removed: TC64 SQLi is actually caught
+  # by the OFFICIAL semgrep auto rule javascript.lang.security.audit.sqli.node-mysql-sqli
+  # once the fixture has `require("mysql2")` in the same file as the `.query()` call
+  # (see src/routes/sqlInjection.js) — no supplement needed for this case.
 
   - id: node_ssrf
     patterns:

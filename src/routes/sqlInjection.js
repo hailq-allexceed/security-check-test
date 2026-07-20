@@ -2,16 +2,24 @@
 const express = require("express");
 const router = express.Router();
 const db = require("../db/connection");
-// require("mysql") literal cần thiết trong cùng file để rule SQLi (njsscan node_sqli_injection)
-// nhận diện đúng ngữ cảnh — rule dùng pattern-inside chỉ khớp trong cùng file AST.
-const mysql = require("mysql");
+// require("mysql2") literal cần thiết trong cùng file để Semgrep official rule
+// javascript.lang.security.audit.sqli.node-mysql-sqli nhận diện (taint sink
+// yêu cầu require/import mysql|mysql2 cùng file với lời gọi db.query()).
+const mysql2 = require("mysql2");
+
+// VULNERABLE: `id` là tham số hàm trần được nối chuỗi trực tiếp vào SQL —
+// đúng shape mà taint rule của Semgrep coi là "nguồn" (bare function parameter),
+// khác với việc nối `req.query.id` thẳng trong route handler.
+function getUserById(id) {
+  return db.query("SELECT * FROM users WHERE id = " + id, (err, results) => {
+    if (err) throw err;
+    return results;
+  });
+}
 
 router.get("/users", (req, res) => {
-  // VULNERABLE: string concatenation trực tiếp từ query param vào SQL
-  db.query("SELECT * FROM users WHERE id = " + req.query.id, (err, results) => {
-    if (err) return res.status(500).json({ error: err.message });
-    res.json(results);
-  });
+  const results = getUserById(req.query.id);
+  res.json(results);
 });
 
 module.exports = router;

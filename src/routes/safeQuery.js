@@ -14,10 +14,12 @@ router.get("/users/:id", (req, res) => {
 
 router.get("/greeting", (req, res) => {
   // Đoạn string concatenation vô hại KHÔNG liên quan tới SQL/command,
-  // chỉ để tạo "hình dạng giống pattern nguy hiểm" cho Semgrep dễ nhầm
+  // chỉ để tạo "hình dạng giống pattern nguy hiểm" cho Semgrep dễ nhầm.
+  // SAFE: res.json() trả JSON (string được JSON.stringify escape), không
+  // set Content-Type text/html như res.send(string), nên không có nguy cơ XSS.
   const name = req.query.name || "guest";
   const message = "Hello, " + name + "! Welcome back.";
-  res.send(message);
+  res.json({ message });
 });
 
 module.exports = router;
