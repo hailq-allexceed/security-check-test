@@ -1,0 +1,16 @@
+{
+  "name": "trivy-test-repo",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Dependency fixtures with known public CVEs, for Trivy CVE/license detection test cases TC74-TC81",
+  "dependencies": {
+    "lodash": "4.17.11",
+    "axios": "0.21.1",
+    "request": "2.88.2",
+    "minimatch": "3.0.4"
+  },
+  "devDependencies": {
+    "minimist": "1.2.5"
+  }
+}
