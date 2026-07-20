@@ -1,0 +1,15 @@
+{
+  "name": "security-check-test",
+  "version": "1.0.0",
+  "description": "Project này dùng để test tool security-check",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@memtrust-cli/linux-x64": "^0.1.1"
+  }
+}

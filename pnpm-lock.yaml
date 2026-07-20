@@ -1,0 +1,24 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@memtrust-cli/linux-x64':
+        specifier: ^0.1.1
+        version: 0.1.1
+
+packages:
+
+  '@memtrust-cli/linux-x64@0.1.1':
+    resolution: {integrity: sha512-Mn6rfxYxLzbFOcsAR87Hq6GhhU0p5TPiL6teowe9DXNCpuyXxyeZAHTfENiwIO/pop1WX6RV/6MLHx4kfNL7Vw==}
+    cpu: [x64]
+    os: [linux]
+
+snapshots:
+
+  '@memtrust-cli/linux-x64@0.1.1': {}
