@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# pnpm
+.pnpm-store/
+
+# Scan results / outputs
+scan-results/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Env
+.env
+.env.local
