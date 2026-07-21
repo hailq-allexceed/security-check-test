@@ -97,5 +97,5 @@ app.get("/slow", (req, res) => {
   setTimeout(() => res.send("finally responded"), 10 * 60 * 1000); // 10 phút — thực tế sẽ vượt timeout trước khi tới đây
 });
 
-const PORT = process.env.PORT || 3001;
-app.listen(PORT, () => console.log(`zap-test-app listening on :${PORT}`));
+const PORT = process.env.PORT || 3002;
+app.listen(PORT, '0.0.0.0', () => console.log(`zap-test-app listening on :${PORT}`));

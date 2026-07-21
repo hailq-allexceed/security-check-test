@@ -1,14 +1,150 @@
 openapi: 3.0.0
 info:
   title: ZAP Test App — Internal API
+  description: >
+    Ứng dụng test nội bộ chứa các endpoint cố ý có lỗ hổng để kiểm thử OWASP ZAP
+    (SQLi, XSS, Open Redirect, Path Traversal, CORS Misconfiguration, Broken Auth, Timeout).
   version: 1.0.0
+servers:
+  - url: http://192.168.10.231:3002
+    description: Test server
 paths:
-  /api/internal/reports:
-    post:
-      summary: Generate an internal report (not linked from any HTML page)
+  /:
+    get:
+      summary: Trang chủ
+      description: Liệt kê liên kết tới các endpoint test để ZAP crawl mặc định tìm thấy.
       responses:
         "200":
-          description: Report generated
+          description: Trang HTML danh sách liên kết
+          content:
+            text/html:
+              schema:
+                type: string
+
+  /api/products:
+    get:
+      summary: Lấy thông tin sản phẩm theo id (SQL Injection target)
+      parameters:
+        - name: id
+          in: query
+          required: true
+          description: ID sản phẩm — nối chuỗi trực tiếp vào câu SQL, không sanitize (VULNERABLE)
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Danh sách sản phẩm khớp id
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    id:
+                      type: integer
+                    name:
+                      type: string
+                    price:
+                      type: number
+        "500":
+          description: Lỗi truy vấn cơ sở dữ liệu
+          content:
+            text/plain:
+              schema:
+                type: string
+
+  /search:
+    get:
+      summary: Tìm kiếm (Reflected XSS target)
+      parameters:
+        - name: q
+          in: query
+          required: true
+          description: Từ khóa tìm kiếm — echo trực tiếp vào HTML, không escape (VULNERABLE)
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Trang HTML hiển thị kết quả tìm kiếm
+          content:
+            text/html:
+              schema:
+                type: string
+
+  /redirect:
+    get:
+      summary: Chuyển hướng theo tham số (Open Redirect target)
+      parameters:
+        - name: url
+          in: query
+          required: true
+          description: URL đích — không whitelist domain, redirect thẳng (VULNERABLE)
+          schema:
+            type: string
+      responses:
+        "302":
+          description: Redirect tới URL được cung cấp
+
+  /files:
+    get:
+      summary: Đọc file trong thư mục uploads (Path Traversal target)
+      parameters:
+        - name: name
+          in: query
+          required: true
+          description: Tên file cần đọc — không validate "../" (VULNERABLE)
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Nội dung file
+          content:
+            application/octet-stream:
+              schema:
+                type: string
+                format: binary
+        "404":
+          description: Không tìm thấy file
+          content:
+            text/plain:
+              schema:
+                type: string
+
+  /api/data:
+    get:
+      summary: Dữ liệu mẫu (CORS Misconfiguration target)
+      description: >
+        Trả về Access-Control-Allow-Origin: * kèm Access-Control-Allow-Credentials: true (VULNERABLE).
+      responses:
+        "200":
+          description: Dữ liệu mẫu
+          headers:
+            Access-Control-Allow-Origin:
+              schema:
+                type: string
+              example: "*"
+            Access-Control-Allow-Credentials:
+              schema:
+                type: string
+              example: "true"
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: string
+
+  /api/internal/reports:
+    post:
+      summary: Tạo báo cáo nội bộ (endpoint không được liên kết từ bất kỳ trang HTML nào)
+      description: >
+        Chỉ khai báo trong openapi.yaml, dùng để kiểm tra khả năng zap-api-scan phát hiện
+        endpoint ẩn không thể tìm thấy qua crawl thông thường (TC88).
+      responses:
+        "200":
+          description: Báo cáo đã được tạo
           content:
             application/json:
               schema:
@@ -18,3 +154,67 @@ paths:
                     type: string
                   id:
                     type: integer
+
+  /api/account/settings:
+    get:
+      summary: Cài đặt tài khoản (yêu cầu đăng nhập qua cookie session)
+      security:
+        - sessionCookie: []
+      responses:
+        "200":
+          description: Cài đặt tài khoản của người dùng đã đăng nhập
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  theme:
+                    type: string
+                  notifications:
+                    type: boolean
+        "401":
+          description: Chưa đăng nhập
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  error:
+                    type: string
+
+  /login:
+    post:
+      summary: Đăng nhập thử (set cookie session — chỉ để test thủ công TC89)
+      responses:
+        "200":
+          description: Đăng nhập thành công, cookie session được set
+          headers:
+            Set-Cookie:
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+
+  /slow:
+    get:
+      summary: Endpoint phản hồi rất chậm (test timeout)
+      description: Chờ 10 phút trước khi phản hồi — thực tế sẽ vượt timeout của scanner trước đó.
+      responses:
+        "200":
+          description: Phản hồi cuối cùng (thực tế hiếm khi tới được do timeout)
+          content:
+            text/plain:
+              schema:
+                type: string
+
+components:
+  securitySchemes:
+    sessionCookie:
+      type: apiKey
+      in: cookie
+      name: session
