@@ -12,6 +12,11 @@ fs.writeFileSync(path.join(uploadsDir, "readme.txt"), "This is a public test fil
 
 app.use(cookieParser());
 
+// Phục vụ openapi.yaml qua HTTP để zap-api-scan.py (-t http://.../openapi.yaml -f openapi) đọc được (TC88)
+app.get("/openapi.yaml", (req, res) => {
+  res.sendFile(path.join(__dirname, "openapi.yaml"));
+});
+
 // NOTE (TC84): không dùng helmet / không set X-Frame-Options, CSP — cố ý để ZAP
 // phát hiện "Missing Security Header" baseline.
 
