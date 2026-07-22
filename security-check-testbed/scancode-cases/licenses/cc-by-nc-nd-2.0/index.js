@@ -1,0 +1,3 @@
+// SPDX-License-Identifier: CC-BY-NC-ND-2.0
+
+module.exports = {};

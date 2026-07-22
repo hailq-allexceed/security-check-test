@@ -1,0 +1,3 @@
+// SPDX-License-Identifier: AGPL-1.0-only
+
+module.exports = {};

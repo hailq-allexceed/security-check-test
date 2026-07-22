@@ -1,0 +1,3 @@
+// SPDX-License-Identifier: MPL-1.1
+
+module.exports = {};
