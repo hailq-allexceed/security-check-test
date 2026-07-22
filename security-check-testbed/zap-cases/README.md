@@ -32,7 +32,7 @@ Compare `zap_report.json`'s alerts against `expected-findings.json`.
 - `secret.txt` (also the path-traversal target for `/files?name=../secret.txt`)
 - `package.json`, `pnpm-lock.yaml` (dependency manifest/lockfile)
 - `data.sqlite` (the live database file)
-- `server.js` and the entire `routes/*.js` source tree (e.g. `/routes/injection.js`) — full source code disclosure
+- `server.js` and each file in `routes/` (`info-leak.js`, `injection.js`, `sql-ssrf.js`, `template-misc.js`, `xml-based.js`, `xss-content.js`), each individually reachable at its own URL, e.g. `/routes/injection.js` — full source code disclosure
 
 All of the above are listed in `expected-findings.json`. `node_modules/` (dependency code), `README.md` and `expected-findings.json` (this test scaffolding, not app secrets), and the `files/` fixture dir (already covered via the `/browse` Directory Browsing case) are also technically servable by the same static mount but are judged not meaningful findings.
 
