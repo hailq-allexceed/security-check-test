@@ -14,6 +14,7 @@ app.get('/health', (req, res) => {
 app.use(require('./routes/sql-ssrf'));
 app.use(require('./routes/info-leak'));
 app.use(require('./routes/injection'));
+app.use(require('./routes/xss-content'));
 
 app.listen(PORT, () => {
   console.log(`zap-cases app listening on http://localhost:${PORT}`);
