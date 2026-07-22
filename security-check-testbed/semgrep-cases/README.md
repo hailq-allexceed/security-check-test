@@ -13,6 +13,10 @@ to the 30 JS files, exit code 0)
 Compare `semgrep_output.json`'s `results[].check_id` / `results[].path` against
 `expected-findings.json`.
 
+`expected-findings.json` paths are forward-slash-normalized relative to the
+repo root, while `semgrep_output.json` (raw semgrep output) stores paths with
+Windows backslashes — normalize separators before diffing the two.
+
 ## Result summary
 
 - 30 fixture files scanned, 60 raw findings, 59 distinct (path, check_id) pairs.
@@ -25,6 +29,12 @@ Compare `semgrep_output.json`'s `results[].check_id` / `results[].path` against
   fire on almost any Express handler lacking CSRF middleware / writing
   request-derived data to the response — not a rule aimed at the fixture's
   specific pattern. See "Generic-only matches" below.
+- Each entry in `expected-findings.json` now carries a `"specific"` boolean:
+  `true` when that entry's own `check_id` is not one of the two generic rules
+  above, `false` when it is. This is entry-level (a pattern-specific file can
+  still have a `false` entry alongside its `true` one), so a diffing script
+  can tell "intended vulnerability confirmed" from "generic rule noise" per
+  finding, not just per file.
 
 ## Known gaps (no `--config auto` finding at all)
 
