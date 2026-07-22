@@ -25,6 +25,17 @@ Compare `zap_report.json`'s alerts against `expected-findings.json`.
 - **40045 Spring4Shell** / **40042 Spring Actuators** — Java Spring-specific.
 - **40029 Trace.axd** — ASP.NET-specific.
 
+## Note: info-leak.js's static mount serves the whole app directory
+
+`routes/info-leak.js` mounts `express.static()` at the app root (`path.join(__dirname, '..')`), not a scoped fixture folder (see Task 11/12 — intentional, not to be changed here). Beyond the four originally-intended leaks (`.env`, `.htaccess`, `config.old.bak`, `.git/HEAD`), this also incidentally serves every other file in `zap-cases/`, including:
+
+- `secret.txt` (also the path-traversal target for `/files?name=../secret.txt`)
+- `package.json`, `pnpm-lock.yaml` (dependency manifest/lockfile)
+- `data.sqlite` (the live database file)
+- `server.js` and the entire `routes/*.js` source tree (e.g. `/routes/injection.js`) — full source code disclosure
+
+All of the above are listed in `expected-findings.json`. `node_modules/` (dependency code), `README.md` and `expected-findings.json` (this test scaffolding, not app secrets), and the `files/` fixture dir (already covered via the `/browse` Directory Browsing case) are also technically servable by the same static mount but are judged not meaningful findings.
+
 ## Known gaps (implemented but likely won't fire, or not implemented)
 
 - **40019-40027 SQL Injection (Time Based)**: sqlite has no `SLEEP()`/`WAITFOR DELAY` equivalent, so ZAP's DBMS-specific time-based payloads may not trigger a detectable delay. `/users-timed` exists for structural coverage only.
