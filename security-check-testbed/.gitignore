@@ -18,3 +18,7 @@ trivy-cases/node_modules/*
 # Fixture packages' own node_modules (none expected -- they have no deps --
 # but excluded defensively in case anyone runs npm/pnpm inside a fixture dir).
 trivy-cases/fixtures/*/node_modules
+
+# zap-cases: normal Express app, node_modules is fully regenerable via
+# `pnpm install` -- no license-fixture concerns here (unlike trivy-cases above).
+zap-cases/node_modules/
