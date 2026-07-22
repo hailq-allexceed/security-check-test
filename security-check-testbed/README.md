@@ -9,5 +9,5 @@ run commands and known gaps:
 - [`trivy-cases/`](trivy-cases/README.md) — CVE + license fixtures (pnpm).
 - [`zap-cases/`](zap-cases/README.md) — Express app (port 3003) for DAST scanning.
 
-Design decisions and rationale: `docs/superpowers/specs/2026-07-22-security-check-testbed-design.md`.
-Source spec: `docs/test-cases-spec.md`.
+Design decisions and rationale: [design spec](../docs/superpowers/specs/2026-07-22-security-check-testbed-design.md).
+Source spec: [test-cases spec](../docs/test-cases-spec.md).
