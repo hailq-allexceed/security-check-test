@@ -1,13 +1,19 @@
-# trivy-cases/node_modules IS intentionally committed (NOT ignored here).
-# Reason (Task 7): the 5 fake license-fixture packages are linked via pnpm's
-# file: protocol. Empirically, pnpm-lock.yaml only records
-# `resolution: {directory: ..., type: directory}` for file: deps -- it does
-# NOT carry the `license` field from the fixture package.json into the
-# lockfile. Trivy's npm/pnpm filesystem analyzer reads installed
-# node_modules/*/package.json directly to detect licenses, so the real
-# node_modules tree must be present in the checked-out repo for Task 8's
-# license scan to see these fixtures. Do not add a node_modules ignore rule
-# for trivy-cases.
+# trivy-cases/node_modules is ignored EXCEPT for the 5 fake license-fixture
+# package dirs below (Task 7 review fix). Reasoning: pnpm-lock.yaml alone is
+# enough for Trivy to scan the ~440 real CVE-test packages (Task 6) --
+# vulnerability scanning works off the lockfile, no installed node_modules
+# needed. But pnpm-lock.yaml only records `resolution: {directory: ...}` for
+# `file:` deps -- it does NOT carry the fixture package.json's `license`
+# field. Only the 5 fake-*-lib fixtures need real, installed package.json
+# files committed so their license field is visible on disk; everything else
+# under node_modules is regenerable via `pnpm install` and must not be
+# committed.
+trivy-cases/node_modules/*
+!trivy-cases/node_modules/fake-gpl-3.0-lib
+!trivy-cases/node_modules/fake-agpl-3.0-lib
+!trivy-cases/node_modules/fake-mpl-2.0-lib
+!trivy-cases/node_modules/fake-wtfpl-lib
+!trivy-cases/node_modules/fake-proprietary-lib
 
 # Fixture packages' own node_modules (none expected -- they have no deps --
 # but excluded defensively in case anyone runs npm/pnpm inside a fixture dir).
