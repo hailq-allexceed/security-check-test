@@ -1,0 +1,41 @@
+{
+  "_comment": "Trimmed native Trivy JSON shape, generated from a real scan (trivy_output.json) with `trivy fs --scanners vuln,license --license-full`. See README.md for run command and known gaps.",
+  "vulnerabilities": [
+    { "PkgName": "lodash", "VulnerabilityID": "CVE-2020-8203", "Severity": "HIGH", "InstalledVersion": "4.17.15" },
+    { "PkgName": "minimist", "VulnerabilityID": "CVE-2021-44906", "Severity": "CRITICAL", "InstalledVersion": "1.2.5" },
+    { "PkgName": "axios", "VulnerabilityID": "CVE-2020-28168", "Severity": "MEDIUM", "InstalledVersion": "0.21.0" },
+    { "PkgName": "node-fetch", "VulnerabilityID": "CVE-2022-0235", "Severity": "HIGH", "InstalledVersion": "2.6.0" },
+    { "PkgName": "qs", "VulnerabilityID": "CVE-2022-24999", "Severity": "HIGH", "InstalledVersion": "6.5.2" },
+    { "PkgName": "y18n", "VulnerabilityID": "CVE-2020-7774", "Severity": "HIGH", "InstalledVersion": "4.0.0" },
+    { "PkgName": "postcss", "VulnerabilityID": "CVE-2021-23368", "Severity": "MEDIUM", "InstalledVersion": "7.0.35" },
+    { "PkgName": "ini", "VulnerabilityID": "CVE-2020-7788", "Severity": "HIGH", "InstalledVersion": "1.3.5" },
+    { "PkgName": "json-schema", "VulnerabilityID": "CVE-2021-3918", "Severity": "CRITICAL", "InstalledVersion": "0.2.3" },
+    { "PkgName": "set-value", "VulnerabilityID": "CVE-2021-23440", "Severity": "HIGH", "InstalledVersion": "4.0.0" },
+    { "PkgName": "ansi-regex", "VulnerabilityID": "CVE-2021-3807", "Severity": "HIGH", "InstalledVersion": "5.0.0" }
+  ],
+  "licenses": [
+    { "PkgName": "axios", "Name": "MIT", "Category": "notice" },
+    { "PkgName": "lodash", "Name": "MIT", "Category": "notice" },
+    { "PkgName": "minimist", "Name": "MIT", "Category": "notice" }
+  ],
+  "license_gap": {
+    "description": "The 5 fake-*-lib packages from Task 7 (file:-protocol / local-directory pnpm dependencies) appear in the scan's package listing (Class=lang-pkgs) but NEVER receive a Licenses entry in the license-scan result (Class=license), despite each fixture's on-disk package.json declaring a license and node_modules content being present.",
+    "reason": "Upstream Trivy limitation, confirmed via isolated minimal repro outside this repo: Trivy's pnpm lockfile parser discards/blanks the resolved version for file:/local-directory dependencies (pnpm-lock.yaml records `version: file:fixtures/<name>` instead of a semver like `1.0.0`). Trivy's license scanner joins on-disk node_modules license data back to lockfile packages using a name+version lookup key; with no usable version for these packages, the join fails silently and no Licenses entry is ever produced. This cannot be fixed via CLI flags, package.json changes, or node_modules content -- it is a parser-level gap in Trivy 0.71.1.",
+    "affected_packages": [
+      { "PkgName": "fake-gpl-3.0-lib", "on_disk_license": "GPL-3.0-only", "detected": false },
+      { "PkgName": "fake-agpl-3.0-lib", "on_disk_license": "AGPL-3.0-only", "detected": false },
+      { "PkgName": "fake-mpl-2.0-lib", "on_disk_license": "MPL-2.0", "detected": false },
+      { "PkgName": "fake-wtfpl-lib", "on_disk_license": "WTFPL", "detected": false },
+      { "PkgName": "fake-proprietary-lib", "on_disk_license": "UNLICENSED", "detected": false }
+    ],
+    "evidence": "In trivy_output.json, the Class=lang-pkgs Packages entries for these 5 names have no \"Version\" field at all (unlike e.g. axios@0.21.0 which has Version:\"0.21.0\" and Licenses:[\"MIT\"]), and none of them have any matching entry in the Class=license Licenses array."
+  },
+  "known_gaps": [
+    {
+      "PkgName": "glob-parent",
+      "VulnerabilityID": "CVE-2020-28469",
+      "expected_because": "glob-parent@3.1.0 (< 5.1.2, the patched version) is present in the dependency tree via chokidar@2.1.8, per docs/test-cases-spec.md section 5.2",
+      "observed": "Not present anywhere in trivy_output.json's Vulnerabilities list for glob-parent, even though glob-parent@3.1.0 IS present in the Packages listing. Trivy's vulnerability DB (Version 2, UpdatedAt 2026-07-22) simply has no advisory record flagging glob-parent@3.1.0 for this CVE at scan time -- an advisory-DB coverage gap, not a configuration or fixture problem."
+    }
+  ]
+}
