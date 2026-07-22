@@ -1094,7 +1094,7 @@ mkdir -p security-check-testbed/zap-cases/routes
     "body-parser": "^1.20.2",
     "better-sqlite3": "^11.3.0",
     "ejs": "^3.1.10",
-    "xmldom": "npm:@xmldom/xmldom@^0.9.6",
+    "@xmldom/xmldom": "^0.9.6",
     "xpath": "^0.0.34",
     "serve-index": "^1.9.1"
   }
