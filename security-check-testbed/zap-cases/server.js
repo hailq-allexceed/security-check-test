@@ -11,13 +11,7 @@ app.get('/health', (req, res) => {
   res.status(200).send('ok');
 });
 
-// Route modules are mounted here by later tasks:
-// app.use(require('./routes/info-leak'));
-// app.use(require('./routes/injection'));
-// app.use(require('./routes/xss-content'));
-// app.use(require('./routes/sql-ssrf'));
-// app.use(require('./routes/xml-based'));
-// app.use(require('./routes/template-misc'));
+app.use(require('./routes/sql-ssrf'));
 
 app.listen(PORT, () => {
   console.log(`zap-cases app listening on http://localhost:${PORT}`);

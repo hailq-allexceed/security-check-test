@@ -22,3 +22,8 @@ trivy-cases/fixtures/*/node_modules
 # zap-cases: normal Express app, node_modules is fully regenerable via
 # `pnpm install` -- no license-fixture concerns here (unlike trivy-cases above).
 zap-cases/node_modules/
+
+# zap-cases: sqlite DB file is re-seeded from scratch on every server start
+# (routes/sql-ssrf.js DELETEs and re-INSERTs the fixture rows) -- runtime
+# artifact, not source.
+zap-cases/data.sqlite
