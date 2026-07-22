@@ -1,0 +1,4031 @@
+{
+  "headers": [
+    {
+      "tool_name": "scancode-toolkit",
+      "tool_version": "33.0.0rc1",
+      "options": {
+        "input": [
+          "security-check-testbed/scancode-cases/licenses"
+        ],
+        "--copyright": true,
+        "--json-pp": "security-check-testbed/scancode-cases/scancode_output.json",
+        "--license": true
+      },
+      "notice": "Generated with ScanCode and provided on an \"AS IS\" BASIS, WITHOUT WARRANTIES\nOR CONDITIONS OF ANY KIND, either express or implied. No content created from\nScanCode should be considered or used as legal advice. Consult an Attorney\nfor any legal advice.\nScanCode is a free software code scanning tool from nexB Inc. and others.\nVisit https://github.com/nexB/scancode-toolkit/ for support and download.",
+      "start_timestamp": "2026-07-22T135442.850182",
+      "end_timestamp": "2026-07-22T135515.861752",
+      "output_format_version": "4.1.0",
+      "duration": 33.01157021522522,
+      "message": null,
+      "errors": [],
+      "warnings": [],
+      "extra_data": {
+        "system_environment": {
+          "operating_system": "win",
+          "cpu_architecture": "64",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "platform_version": "10.0.26200",
+          "python_version": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]"
+        },
+        "spdx_license_list_version": "3.28",
+        "files_count": 59
+      }
+    }
+  ],
+  "license_detections": [
+    {
+      "identifier": "agpl_1_0-306e4c2d-fb57-7ee7-a0c4-6aabec0aa82f",
+      "license_expression": "agpl-1.0",
+      "license_expression_spdx": "AGPL-1.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "agpl-1.0",
+          "license_expression_spdx": "AGPL-1.0-only",
+          "from_file": "licenses/agpl-1.0/LICENSE",
+          "start_line": 1,
+          "end_line": 86,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 2622,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "agpl-1.0.LICENSE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/agpl-1.0.LICENSE"
+        }
+      ]
+    },
+    {
+      "identifier": "agpl_1_0-f8d0a97e-dc5c-4399-2895-1a1f5ccd4f59",
+      "license_expression": "agpl-1.0",
+      "license_expression_spdx": "AGPL-1.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "agpl-1.0",
+          "license_expression_spdx": "AGPL-1.0-only",
+          "from_file": "licenses/agpl-1.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 7,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-agpl_1_0-a06b330896410ca2aa9e990cc59e3b00694cb053",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "agpl_3_0-0bed8dea-334f-6bb4-5c12-6df57a2f51e9",
+      "license_expression": "agpl-3.0",
+      "license_expression_spdx": "AGPL-3.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "agpl-3.0",
+          "license_expression_spdx": "AGPL-3.0-only",
+          "from_file": "licenses/agpl-3.0/LICENSE",
+          "start_line": 1,
+          "end_line": 235,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 5386,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "agpl-3.0.SPDX.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/agpl-3.0.SPDX.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "agpl_3_0-3e4cfc4d-0f7c-12ef-2390-91722108dc76",
+      "license_expression": "agpl-3.0",
+      "license_expression_spdx": "AGPL-3.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "agpl-3.0",
+          "license_expression_spdx": "AGPL-3.0-only",
+          "from_file": "licenses/agpl-3.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 7,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-agpl_3_0-6cce8fdb9a8fd4752ab97045f9e1aca5ffdc8405",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "bsl_1_1-09f5cde8-e8d4-534c-81d9-215e6435a98e",
+      "license_expression": "bsl-1.1",
+      "license_expression_spdx": "BUSL-1.1",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "bsl-1.1",
+          "license_expression_spdx": "BUSL-1.1",
+          "from_file": "licenses/busl-1.1/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 6,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-bsl_1_1-4feff06fac96ce48732f15cc0e0ff8e8e394719e",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "bsl_1_1-75ae025f-4500-81ac-fd19-987eca6a28f4",
+      "license_expression": "bsl-1.1",
+      "license_expression_spdx": "BUSL-1.1",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "bsl-1.1",
+          "license_expression_spdx": "BUSL-1.1",
+          "from_file": "licenses/busl-1.1/LICENSE",
+          "start_line": 1,
+          "end_line": 71,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 545,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "bsl-1.1_12.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/bsl-1.1_12.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_1_0-1a386a7b-5777-939d-e8be-b059222dec3d",
+      "license_expression": "cc-by-nc-1.0",
+      "license_expression_spdx": "CC-BY-NC-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-1.0",
+          "license_expression_spdx": "CC-BY-NC-1.0",
+          "from_file": "licenses/cc-by-nc-1.0/LICENSE",
+          "start_line": 1,
+          "end_line": 75,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 1866,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-1.0_9.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-1.0_9.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_1_0-3d67531b-0d19-3a54-a870-ec2530f9c8b2",
+      "license_expression": "cc-by-nc-1.0",
+      "license_expression_spdx": "CC-BY-NC-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-1.0",
+          "license_expression_spdx": "CC-BY-NC-1.0",
+          "from_file": "licenses/cc-by-nc-1.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 8,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_1_0-f2f352a10889bc6a591e77317e4557cabdc8bf7a",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_2_0-0ffdc52a-5ef4-0c60-64b5-85584b29fe2f",
+      "license_expression": "cc-by-nc-2.0",
+      "license_expression_spdx": "CC-BY-NC-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-2.0",
+          "license_expression_spdx": "CC-BY-NC-2.0",
+          "from_file": "licenses/cc-by-nc-2.0/LICENSE",
+          "start_line": 1,
+          "end_line": 81,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 2107,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-2.0_7.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-2.0_7.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_2_0-5622da7c-4cce-40f8-89ad-636c5e137ee6",
+      "license_expression": "cc-by-nc-2.0",
+      "license_expression_spdx": "CC-BY-NC-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-2.0",
+          "license_expression_spdx": "CC-BY-NC-2.0",
+          "from_file": "licenses/cc-by-nc-2.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 8,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_2_0-bffca1032b181042fee6a283a8c48978c784463e",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_3_0-4170dbaa-9fc0-e2b7-f5d6-fd85eeb6be77",
+      "license_expression": "cc-by-nc-3.0",
+      "license_expression_spdx": "CC-BY-NC-3.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-3.0",
+          "license_expression_spdx": "CC-BY-NC-3.0",
+          "from_file": "licenses/cc-by-nc-3.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 8,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_3_0-960dd290cfdda7f32cdd3d7fca5c5280d015ee2e",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_3_0-52d38380-102e-7981-ea5e-564f916b62a4",
+      "license_expression": "cc-by-nc-3.0",
+      "license_expression_spdx": "CC-BY-NC-3.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-3.0",
+          "license_expression_spdx": "CC-BY-NC-3.0",
+          "from_file": "licenses/cc-by-nc-3.0/LICENSE",
+          "start_line": 1,
+          "end_line": 334,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 3087,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-3.0.LICENSE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/cc-by-nc-3.0.LICENSE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_4_0-5b7e9c69-a4f4-0a2f-2146-856b85a5a600",
+      "license_expression": "cc-by-nc-4.0",
+      "license_expression_spdx": "CC-BY-NC-4.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-4.0",
+          "license_expression_spdx": "CC-BY-NC-4.0",
+          "from_file": "licenses/cc-by-nc-4.0/LICENSE",
+          "start_line": 1,
+          "end_line": 158,
+          "matcher": "3-seq",
+          "score": 98.8,
+          "matched_length": 2625,
+          "match_coverage": 98.8,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-4.0_23.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-4.0_23.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_4_0-b1d46096-5542-bade-8dca-af79ca43b87f",
+      "license_expression": "cc-by-nc-4.0",
+      "license_expression_spdx": "CC-BY-NC-4.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-4.0",
+          "license_expression_spdx": "CC-BY-NC-4.0",
+          "from_file": "licenses/cc-by-nc-4.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 8,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_4_0-dc1ea89d0e25442bfbac69d2f46dc0a00df54c4a",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_nd_1_0-df32c9f0-57c6-1d08-770b-fc6dc1bd9c30",
+      "license_expression": "cc-by-nc-nd-1.0",
+      "license_expression_spdx": "CC-BY-NC-ND-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-nd-1.0",
+          "license_expression_spdx": "CC-BY-NC-ND-1.0",
+          "from_file": "licenses/cc-by-nc-nd-1.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 9,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_nd_1_0-ce19d1a5359bd8a20814c7eab9f020a3fb7a45d5",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_nd_1_0-e66515da-4ce2-c626-58e8-45d1007cd9dd",
+      "license_expression": "cc-by-nc-nd-1.0",
+      "license_expression_spdx": "CC-BY-NC-ND-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-nd-1.0",
+          "license_expression_spdx": "CC-BY-NC-ND-1.0",
+          "from_file": "licenses/cc-by-nc-nd-1.0/LICENSE",
+          "start_line": 1,
+          "end_line": 75,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 1728,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-nd-1.0_57.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-nd-1.0_57.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_nd_2_0-2b866c30-bc46-13cd-3d16-0e481aeb15b7",
+      "license_expression": "cc-by-nc-nd-2.0",
+      "license_expression_spdx": "CC-BY-NC-ND-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-nd-2.0",
+          "license_expression_spdx": "CC-BY-NC-ND-2.0",
+          "from_file": "licenses/cc-by-nc-nd-2.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 9,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_nd_2_0-15ef8047a3789014b00262068d41acd65fb1bab8",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_nd_2_0-6b1a83ac-6ff6-1d7c-145d-8cf62ca92e28",
+      "license_expression": "cc-by-nc-nd-2.0",
+      "license_expression_spdx": "CC-BY-NC-ND-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-nd-2.0",
+          "license_expression_spdx": "CC-BY-NC-ND-2.0",
+          "from_file": "licenses/cc-by-nc-nd-2.0/LICENSE",
+          "start_line": 1,
+          "end_line": 77,
+          "matcher": "3-seq",
+          "score": 99.95,
+          "matched_length": 1971,
+          "match_coverage": 99.95,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-nd-2.0_22.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-nd-2.0_22.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_nd_3_0-0a24ca90-b622-bd44-c3af-5938ef00f42c",
+      "license_expression": "cc-by-nc-nd-3.0",
+      "license_expression_spdx": "CC-BY-NC-ND-3.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-nd-3.0",
+          "license_expression_spdx": "CC-BY-NC-ND-3.0",
+          "from_file": "licenses/cc-by-nc-nd-3.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 9,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_nd_3_0-d6b7022a9ac9092494ddbb622f19e81cbe5752cd",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_nd_3_0-a461347b-a5ae-2d83-83b3-9383118b1828",
+      "license_expression": "cc-by-nc-nd-3.0",
+      "license_expression_spdx": "CC-BY-NC-ND-3.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-nd-3.0",
+          "license_expression_spdx": "CC-BY-NC-ND-3.0",
+          "from_file": "licenses/cc-by-nc-nd-3.0/LICENSE",
+          "start_line": 1,
+          "end_line": 308,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 2812,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-nd-3.0.LICENSE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/cc-by-nc-nd-3.0.LICENSE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_nd_4_0-249ec28f-edb5-5429-9274-69c8654c460c",
+      "license_expression": "cc-by-nc-nd-4.0",
+      "license_expression_spdx": "CC-BY-NC-ND-4.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-nd-4.0",
+          "license_expression_spdx": "CC-BY-NC-ND-4.0",
+          "from_file": "licenses/cc-by-nc-nd-4.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 9,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_nd_4_0-f61244848765b01634cfe466ee237a1392e0abc0",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_nd_4_0-e8cd36bd-dbe3-7489-145c-91685d905f73",
+      "license_expression": "cc-by-nc-nd-4.0",
+      "license_expression_spdx": "CC-BY-NC-ND-4.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-nd-4.0",
+          "license_expression_spdx": "CC-BY-NC-ND-4.0",
+          "from_file": "licenses/cc-by-nc-nd-4.0/LICENSE",
+          "start_line": 1,
+          "end_line": 155,
+          "matcher": "3-seq",
+          "score": 98.78,
+          "matched_length": 2592,
+          "match_coverage": 98.78,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-nd-4.0_53.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-nd-4.0_53.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_sa_1_0-de6db836-25da-bc5d-23f6-2d8802562e1a",
+      "license_expression": "cc-by-nc-sa-1.0",
+      "license_expression_spdx": "CC-BY-NC-SA-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-sa-1.0",
+          "license_expression_spdx": "CC-BY-NC-SA-1.0",
+          "from_file": "licenses/cc-by-nc-sa-1.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 9,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_sa_1_0-c5a8eaacbb8cee095bccfb492f2a56ecd4eef311",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_sa_1_0-ed9b5db8-807e-7251-7bbc-de1eb7e72454",
+      "license_expression": "cc-by-nc-sa-1.0",
+      "license_expression_spdx": "CC-BY-NC-SA-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-sa-1.0",
+          "license_expression_spdx": "CC-BY-NC-SA-1.0",
+          "from_file": "licenses/cc-by-nc-sa-1.0/LICENSE",
+          "start_line": 1,
+          "end_line": 83,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 2045,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-sa-1.0_15.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-sa-1.0_15.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_sa_2_0-18892dd9-79bf-cc62-debe-52c29485ec0d",
+      "license_expression": "cc-by-nc-sa-2.0",
+      "license_expression_spdx": "CC-BY-NC-SA-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-sa-2.0",
+          "license_expression_spdx": "CC-BY-NC-SA-2.0",
+          "from_file": "licenses/cc-by-nc-sa-2.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 9,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_sa_2_0-3bf41de129b3c4e864cfd4034504b2102cc5305b",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_sa_2_0-33227f8b-dae8-81a9-ba18-f22c59d92590",
+      "license_expression": "cc-by-nc-sa-2.0",
+      "license_expression_spdx": "CC-BY-NC-SA-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-sa-2.0",
+          "license_expression_spdx": "CC-BY-NC-SA-2.0",
+          "from_file": "licenses/cc-by-nc-sa-2.0/LICENSE",
+          "start_line": 1,
+          "end_line": 87,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 2351,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-sa-2.0_23.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-sa-2.0_23.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_sa_3_0-a217a7fb-393a-ebcd-76f4-99547a525b0c",
+      "license_expression": "cc-by-nc-sa-3.0",
+      "license_expression_spdx": "CC-BY-NC-SA-3.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-sa-3.0",
+          "license_expression_spdx": "CC-BY-NC-SA-3.0",
+          "from_file": "licenses/cc-by-nc-sa-3.0/LICENSE",
+          "start_line": 1,
+          "end_line": 360,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 3362,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-sa-3.0.LICENSE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/cc-by-nc-sa-3.0.LICENSE"
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_sa_3_0-b8a97bae-7bb0-f1bc-c125-42a375f28ffd",
+      "license_expression": "cc-by-nc-sa-3.0",
+      "license_expression_spdx": "CC-BY-NC-SA-3.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-sa-3.0",
+          "license_expression_spdx": "CC-BY-NC-SA-3.0",
+          "from_file": "licenses/cc-by-nc-sa-3.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 9,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_sa_3_0-f8629cab747bd754fc4f6f1aad8f89609fe8d91f",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_sa_4_0-964b4d0b-3ff0-c9bb-2b2c-2eb90ca12320",
+      "license_expression": "cc-by-nc-sa-4.0",
+      "license_expression_spdx": "CC-BY-NC-SA-4.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-sa-4.0",
+          "license_expression_spdx": "CC-BY-NC-SA-4.0",
+          "from_file": "licenses/cc-by-nc-sa-4.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 9,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-cc_by_nc_sa_4_0-e276a2b32feb6405ce2843baab729cbb42cbc4dd",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "cc_by_nc_sa_4_0-c037ca8a-89b6-bdd7-7f77-a628d5a8ea72",
+      "license_expression": "cc-by-nc-sa-4.0",
+      "license_expression_spdx": "CC-BY-NC-SA-4.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "cc-by-nc-sa-4.0",
+          "license_expression_spdx": "CC-BY-NC-SA-4.0",
+          "from_file": "licenses/cc-by-nc-sa-4.0/LICENSE",
+          "start_line": 1,
+          "end_line": 170,
+          "matcher": "3-seq",
+          "score": 98.88,
+          "matched_length": 2829,
+          "match_coverage": 98.88,
+          "rule_relevance": 100,
+          "rule_identifier": "cc-by-nc-sa-4.0_23.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-sa-4.0_23.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "commons_clause_and_apache_2_0-f2d18a7d-3d52-0ef7-cbe3-15e21b4ae465",
+      "license_expression": "commons-clause AND apache-2.0",
+      "license_expression_spdx": "LicenseRef-scancode-commons-clause AND Apache-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "commons-clause",
+          "license_expression_spdx": "LicenseRef-scancode-commons-clause",
+          "from_file": "licenses/commons-clause/LICENSE",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "commons-clause_6.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/commons-clause_6.RULE"
+        },
+        {
+          "license_expression": "commons-clause",
+          "license_expression_spdx": "LicenseRef-scancode-commons-clause",
+          "from_file": "licenses/commons-clause/LICENSE",
+          "start_line": 3,
+          "end_line": 9,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 134,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "commons-clause_5.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/commons-clause_5.RULE"
+        },
+        {
+          "license_expression": "apache-2.0",
+          "license_expression_spdx": "Apache-2.0",
+          "from_file": "licenses/commons-clause/LICENSE",
+          "start_line": 12,
+          "end_line": 12,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 3,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx_license_id_apache-2.0_for_apache-2.0.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/spdx_license_id_apache-2.0_for_apache-2.0.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "elastic_license_v2-bf70c671-10ac-669e-5fcf-d3bf9b91adbf",
+      "license_expression": "elastic-license-v2",
+      "license_expression_spdx": "Elastic-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "elastic-license-v2",
+          "license_expression_spdx": "Elastic-2.0",
+          "from_file": "licenses/elastic-2.0/LICENSE",
+          "start_line": 1,
+          "end_line": 93,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 618,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "elastic-license-v2.LICENSE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/elastic-license-v2.LICENSE"
+        }
+      ]
+    },
+    {
+      "identifier": "elastic_license_v2-f414e652-bc4d-e69c-b3b5-170b6310f76e",
+      "license_expression": "elastic-license-v2",
+      "license_expression_spdx": "Elastic-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "elastic-license-v2",
+          "license_expression_spdx": "Elastic-2.0",
+          "from_file": "licenses/elastic-2.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 6,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-elastic_license_v2-d44d83ea384102f6b1dcd2a5fdca0f4817238c5c",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "gpl_1_0-2a1eca0f-1482-2771-0d21-dee5c9ab7c9c",
+      "license_expression": "gpl-1.0",
+      "license_expression_spdx": "GPL-1.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "gpl-1.0",
+          "license_expression_spdx": "GPL-1.0-only",
+          "from_file": "licenses/gpl-1.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 7,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-gpl_1_0-9319d005f4002e94caecb3389eb725caef6aede5",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "gpl_1_0-62f5358a-a557-dd0c-9f35-4a1296da2180",
+      "license_expression": "gpl-1.0",
+      "license_expression_spdx": "GPL-1.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "gpl-1.0",
+          "license_expression_spdx": "GPL-1.0-only",
+          "from_file": "licenses/gpl-1.0/LICENSE",
+          "start_line": 1,
+          "end_line": 100,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 2036,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "gpl-1.0_11.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-1.0_11.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "gpl_2_0-a1a05dc2-c65f-bb84-fa0f-d168c9377592",
+      "license_expression": "gpl-2.0",
+      "license_expression_spdx": "GPL-2.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "gpl-2.0",
+          "license_expression_spdx": "GPL-2.0-only",
+          "from_file": "licenses/gpl-2.0/LICENSE",
+          "start_line": 1,
+          "end_line": 117,
+          "matcher": "3-seq",
+          "score": 98.22,
+          "matched_length": 2875,
+          "match_coverage": 98.22,
+          "rule_relevance": 100,
+          "rule_identifier": "gpl-2.0.SPDX.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-2.0.SPDX.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "gpl_2_0-fd0f6d02-c1e9-67cc-bf77-3074c3e4340d",
+      "license_expression": "gpl-2.0",
+      "license_expression_spdx": "GPL-2.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "gpl-2.0",
+          "license_expression_spdx": "GPL-2.0-only",
+          "from_file": "licenses/gpl-2.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 7,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-gpl_2_0-479884a8d056431f986f8063aae74faa9a4bb5ef",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "gpl_3_0-58db94b7-9132-4d6e-1d4e-865d746fdc86",
+      "license_expression": "gpl-3.0",
+      "license_expression_spdx": "GPL-3.0-only",
+      "detection_count": 2,
+      "reference_matches": [
+        {
+          "license_expression": "gpl-3.0",
+          "license_expression_spdx": "GPL-3.0-only",
+          "from_file": "licenses/commons-clause/LICENSE",
+          "start_line": 17,
+          "end_line": 248,
+          "matcher": "3-seq",
+          "score": 99.98,
+          "matched_length": 5513,
+          "match_coverage": 99.98,
+          "rule_relevance": 100,
+          "rule_identifier": "gpl-3.0_331.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-3.0_331.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "gpl_3_0-e39f7784-6450-5675-b07b-42d9f930f54c",
+      "license_expression": "gpl-3.0",
+      "license_expression_spdx": "GPL-3.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "gpl-3.0",
+          "license_expression_spdx": "GPL-3.0-only",
+          "from_file": "licenses/gpl-3.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 7,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "gpl-3.0_623.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-3.0_623.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "gpl_3_0_with_unknown_spdx-6aa737e2-0d02-1b6c-4b5f-b553846a2948",
+      "license_expression": "gpl-3.0 WITH unknown-spdx",
+      "license_expression_spdx": "GPL-3.0-only WITH LicenseRef-scancode-unknown-spdx",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "gpl-3.0 WITH unknown-spdx",
+          "license_expression_spdx": "GPL-3.0-only WITH LicenseRef-scancode-unknown-spdx",
+          "from_file": "licenses/commons-clause/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 10,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-gpl_3_0_with_unknown_spdx-f2c0345eedf0ac32977e088a562b43b0a4538f20",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "lgpl_2_0-16072789-46b3-e77c-70c1-9cc5ffed737b",
+      "license_expression": "lgpl-2.0",
+      "license_expression_spdx": "LGPL-2.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "lgpl-2.0",
+          "license_expression_spdx": "LGPL-2.0-only",
+          "from_file": "licenses/lgpl-2.0/LICENSE",
+          "start_line": 1,
+          "end_line": 175,
+          "matcher": "3-seq",
+          "score": 99.93,
+          "matched_length": 4099,
+          "match_coverage": 99.93,
+          "rule_relevance": 100,
+          "rule_identifier": "lgpl-2.0.LICENSE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/lgpl-2.0.LICENSE"
+        }
+      ]
+    },
+    {
+      "identifier": "lgpl_2_0-f39a1e16-fb0a-6311-a3ae-6367026f830c",
+      "license_expression": "lgpl-2.0",
+      "license_expression_spdx": "LGPL-2.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "lgpl-2.0",
+          "license_expression_spdx": "LGPL-2.0-only",
+          "from_file": "licenses/lgpl-2.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 7,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-lgpl_2_0-c3e4f826d58835f77860148f91e040cd9aee3aa0",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "lgpl_2_1-b13ead78-f1df-1d3c-d57d-4c3385f5ac37",
+      "license_expression": "lgpl-2.1",
+      "license_expression_spdx": "LGPL-2.1-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "lgpl-2.1",
+          "license_expression_spdx": "LGPL-2.1-only",
+          "from_file": "licenses/lgpl-2.1/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 7,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-lgpl_2_1-0c8518eaf42cca88afdb3bf38b82198206fad6a3",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "lgpl_2_1-e457a7a6-f80b-8bc4-8867-0a1b3a191022",
+      "license_expression": "lgpl-2.1",
+      "license_expression_spdx": "LGPL-2.1-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "lgpl-2.1",
+          "license_expression_spdx": "LGPL-2.1-only",
+          "from_file": "licenses/lgpl-2.1/LICENSE",
+          "start_line": 1,
+          "end_line": 176,
+          "matcher": "3-seq",
+          "score": 99.98,
+          "matched_length": 4287,
+          "match_coverage": 99.98,
+          "rule_relevance": 100,
+          "rule_identifier": "lgpl-2.1.LICENSE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/lgpl-2.1.LICENSE"
+        }
+      ]
+    },
+    {
+      "identifier": "lgpl_3_0-8bb831bb-5b6f-bfa7-b09f-9cbcc1c8c1f6",
+      "license_expression": "lgpl-3.0",
+      "license_expression_spdx": "LGPL-3.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "lgpl-3.0",
+          "license_expression_spdx": "LGPL-3.0-only",
+          "from_file": "licenses/lgpl-3.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 7,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-lgpl_3_0-af7938ee2e8334575445f9728f8509bf8e81d83e",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "lgpl_3_0_and_gpl_3_0-5c9210a0-ee93-147e-a6fc-fcb158a3a01f",
+      "license_expression": "lgpl-3.0 AND gpl-3.0",
+      "license_expression_spdx": "LGPL-3.0-only AND GPL-3.0-only",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "lgpl-3.0",
+          "license_expression_spdx": "LGPL-3.0-only",
+          "from_file": "licenses/lgpl-3.0/LICENSE",
+          "start_line": 1,
+          "end_line": 71,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 1194,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "lgpl-3.0_prep.ai.mit.edu.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/lgpl-3.0_prep.ai.mit.edu.RULE"
+        },
+        {
+          "license_expression": "gpl-3.0",
+          "license_expression_spdx": "GPL-3.0-only",
+          "from_file": "licenses/lgpl-3.0/LICENSE",
+          "start_line": 73,
+          "end_line": 304,
+          "matcher": "3-seq",
+          "score": 98.24,
+          "matched_length": 5513,
+          "match_coverage": 98.24,
+          "rule_relevance": 100,
+          "rule_identifier": "gpl-3.0.SPDX.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-3.0.SPDX.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "mongodb_sspl_1_0-017800d3-f073-9968-6974-00e10eb0b22e",
+      "license_expression": "mongodb-sspl-1.0",
+      "license_expression_spdx": "SSPL-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "mongodb-sspl-1.0",
+          "license_expression_spdx": "SSPL-1.0",
+          "from_file": "licenses/sspl-1.0/LICENSE",
+          "start_line": 1,
+          "end_line": 557,
+          "matcher": "3-seq",
+          "score": 99.98,
+          "matched_length": 4611,
+          "match_coverage": 99.98,
+          "rule_relevance": 100,
+          "rule_identifier": "mongodb-sspl-1.0.LICENSE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/mongodb-sspl-1.0.LICENSE"
+        }
+      ]
+    },
+    {
+      "identifier": "mongodb_sspl_1_0-79781f9e-6083-62c3-e3f2-4918d7068da7",
+      "license_expression": "mongodb-sspl-1.0",
+      "license_expression_spdx": "SSPL-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "mongodb-sspl-1.0",
+          "license_expression_spdx": "SSPL-1.0",
+          "from_file": "licenses/sspl-1.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 6,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-mongodb_sspl_1_0-6d682c209fac91db0a88da693615007ad4673c51",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "mpl_1_0-63bb33b6-1d01-be2d-ec6d-31a617eb69ce",
+      "license_expression": "mpl-1.0",
+      "license_expression_spdx": "MPL-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "mpl-1.0",
+          "license_expression_spdx": "MPL-1.0",
+          "from_file": "licenses/mpl-1.0/LICENSE",
+          "start_line": 1,
+          "end_line": 123,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 2853,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "mpl-1.0.LICENSE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/mpl-1.0.LICENSE"
+        }
+      ]
+    },
+    {
+      "identifier": "mpl_1_0-76914103-9192-6f3f-d1d2-b83b1ce67393",
+      "license_expression": "mpl-1.0",
+      "license_expression_spdx": "MPL-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "mpl-1.0",
+          "license_expression_spdx": "MPL-1.0",
+          "from_file": "licenses/mpl-1.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 6,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-mpl_1_0-828c48951082cdf1e66b8f8eb9056e1efb91fa76",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "mpl_1_1-2713b525-630a-d8a7-c0b4-3fa4772a4f29",
+      "license_expression": "mpl-1.1",
+      "license_expression_spdx": "MPL-1.1",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "mpl-1.1",
+          "license_expression_spdx": "MPL-1.1",
+          "from_file": "licenses/mpl-1.1/LICENSE",
+          "start_line": 1,
+          "end_line": 143,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 3716,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "mpl-1.1_73.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/mpl-1.1_73.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "mpl_1_1-786736bf-680f-3b13-2dd1-a5bf473f081f",
+      "license_expression": "mpl-1.1",
+      "license_expression_spdx": "MPL-1.1",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "mpl-1.1",
+          "license_expression_spdx": "MPL-1.1",
+          "from_file": "licenses/mpl-1.1/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 6,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-mpl_1_1-6d027ef6ad88fc977ca5f31e8f0aeec0dc4ac369",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "mpl_2_0-3d47bae7-1830-f55f-2046-c4c0017f6862",
+      "license_expression": "mpl-2.0",
+      "license_expression_spdx": "MPL-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "mpl-2.0",
+          "license_expression_spdx": "MPL-2.0",
+          "from_file": "licenses/mpl-2.0/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 6,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-mpl_2_0-f9092eff094f78567faa98434079e49957ebfe66",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "mpl_2_0-7736922e-369a-d196-7cb1-ad96cd805ee8",
+      "license_expression": "mpl-2.0",
+      "license_expression_spdx": "MPL-2.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "mpl-2.0",
+          "license_expression_spdx": "MPL-2.0",
+          "from_file": "licenses/mpl-2.0/LICENSE",
+          "start_line": 1,
+          "end_line": 373,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 2371,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "mpl-2.0_10.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/mpl-2.0_10.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "wtfpl_2_0-5ace3613-8fb2-6f53-8477-4a7a5357eeb1",
+      "license_expression": "wtfpl-2.0",
+      "license_expression_spdx": "WTFPL",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "wtfpl-2.0",
+          "license_expression_spdx": "WTFPL",
+          "from_file": "licenses/wtfpl/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "1-spdx-id",
+          "score": 100.0,
+          "matched_length": 4,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "spdx-license-identifier-wtfpl_2_0-4d55aeafe1f7093a36c66e2faa00e97211eef799",
+          "rule_url": null
+        }
+      ]
+    },
+    {
+      "identifier": "wtfpl_2_0-fdd2a9c6-48b0-ad6d-8f05-125cc741187f",
+      "license_expression": "wtfpl-2.0",
+      "license_expression_spdx": "WTFPL",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "wtfpl-2.0",
+          "license_expression_spdx": "WTFPL",
+          "from_file": "licenses/wtfpl/LICENSE",
+          "start_line": 1,
+          "end_line": 11,
+          "matcher": "1-hash",
+          "score": 100.0,
+          "matched_length": 75,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "wtfpl-2.0.SPDX.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/wtfpl-2.0.SPDX.RULE"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "licenses",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/agpl-1.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/agpl-1.0/index.js",
+      "type": "file",
+      "detected_license_expression": "agpl-1.0",
+      "detected_license_expression_spdx": "AGPL-1.0-only",
+      "license_detections": [
+        {
+          "license_expression": "agpl-1.0",
+          "license_expression_spdx": "AGPL-1.0-only",
+          "matches": [
+            {
+              "license_expression": "agpl-1.0",
+              "license_expression_spdx": "AGPL-1.0-only",
+              "from_file": "licenses/agpl-1.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 7,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-agpl_1_0-82700691f21a7dfc3eaf917b84094919f42b58fe",
+              "rule_url": null
+            }
+          ],
+          "identifier": "agpl_1_0-f8d0a97e-dc5c-4399-2895-1a1f5ccd4f59"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 77.78,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/agpl-1.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "agpl-1.0",
+      "detected_license_expression_spdx": "AGPL-1.0-only",
+      "license_detections": [
+        {
+          "license_expression": "agpl-1.0",
+          "license_expression_spdx": "AGPL-1.0-only",
+          "matches": [
+            {
+              "license_expression": "agpl-1.0",
+              "license_expression_spdx": "AGPL-1.0-only",
+              "from_file": "licenses/agpl-1.0/LICENSE",
+              "start_line": 1,
+              "end_line": 86,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 2622,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "agpl-1.0.LICENSE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/agpl-1.0.LICENSE"
+            }
+          ],
+          "identifier": "agpl_1_0-306e4c2d-fb57-7ee7-a0c4-6aabec0aa82f"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 2002 Affero Inc.",
+          "start_line": 2,
+          "end_line": 2
+        },
+        {
+          "copyright": "copyright (c) 1989, 1991 Free Software Foundation, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "copyright": "copyrighted by Affero, Inc.",
+          "start_line": 80,
+          "end_line": 80
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Affero Inc.",
+          "start_line": 2,
+          "end_line": 2
+        },
+        {
+          "holder": "Free Software Foundation, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "holder": "Affero, Inc.",
+          "start_line": 80,
+          "end_line": 80
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/agpl-3.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/agpl-3.0/index.js",
+      "type": "file",
+      "detected_license_expression": "agpl-3.0",
+      "detected_license_expression_spdx": "AGPL-3.0-only",
+      "license_detections": [
+        {
+          "license_expression": "agpl-3.0",
+          "license_expression_spdx": "AGPL-3.0-only",
+          "matches": [
+            {
+              "license_expression": "agpl-3.0",
+              "license_expression_spdx": "AGPL-3.0-only",
+              "from_file": "licenses/agpl-3.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 7,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-agpl_3_0-546c834115c830b98832e2beb26d5ad1a0720ecd",
+              "rule_url": null
+            }
+          ],
+          "identifier": "agpl_3_0-3e4cfc4d-0f7c-12ef-2390-91722108dc76"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 77.78,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/agpl-3.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "agpl-3.0",
+      "detected_license_expression_spdx": "AGPL-3.0-only",
+      "license_detections": [
+        {
+          "license_expression": "agpl-3.0",
+          "license_expression_spdx": "AGPL-3.0-only",
+          "matches": [
+            {
+              "license_expression": "agpl-3.0",
+              "license_expression_spdx": "AGPL-3.0-only",
+              "from_file": "licenses/agpl-3.0/LICENSE",
+              "start_line": 1,
+              "end_line": 235,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 5386,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "agpl-3.0.SPDX.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/agpl-3.0.SPDX.RULE"
+            }
+          ],
+          "identifier": "agpl_3_0-0bed8dea-334f-6bb4-5c12-6df57a2f51e9"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 2007 Free Software Foundation, Inc. http://fsf.org",
+          "start_line": 4,
+          "end_line": 4
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Free Software Foundation, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/busl-1.1",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/busl-1.1/index.js",
+      "type": "file",
+      "detected_license_expression": "bsl-1.1",
+      "detected_license_expression_spdx": "BUSL-1.1",
+      "license_detections": [
+        {
+          "license_expression": "bsl-1.1",
+          "license_expression_spdx": "BUSL-1.1",
+          "matches": [
+            {
+              "license_expression": "bsl-1.1",
+              "license_expression_spdx": "BUSL-1.1",
+              "from_file": "licenses/busl-1.1/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 6,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-bsl_1_1-ee56ee03a901c41380e1820968d76b20c3531ce2",
+              "rule_url": null
+            }
+          ],
+          "identifier": "bsl_1_1-09f5cde8-e8d4-534c-81d9-215e6435a98e"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 75.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/busl-1.1/LICENSE",
+      "type": "file",
+      "detected_license_expression": "bsl-1.1",
+      "detected_license_expression_spdx": "BUSL-1.1",
+      "license_detections": [
+        {
+          "license_expression": "bsl-1.1",
+          "license_expression_spdx": "BUSL-1.1",
+          "matches": [
+            {
+              "license_expression": "bsl-1.1",
+              "license_expression_spdx": "BUSL-1.1",
+              "from_file": "licenses/busl-1.1/LICENSE",
+              "start_line": 1,
+              "end_line": 71,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 545,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "bsl-1.1_12.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/bsl-1.1_12.RULE"
+            }
+          ],
+          "identifier": "bsl_1_1-75ae025f-4500-81ac-fd19-987eca6a28f4"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [
+        {
+          "copyright": "copyright (c) 2017 MariaDB Corporation Ab",
+          "start_line": 3,
+          "end_line": 3
+        }
+      ],
+      "holders": [
+        {
+          "holder": "MariaDB Corporation Ab",
+          "start_line": 3,
+          "end_line": 3
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-1.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-1.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-1.0",
+      "detected_license_expression_spdx": "CC-BY-NC-1.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-1.0",
+          "license_expression_spdx": "CC-BY-NC-1.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-1.0",
+              "license_expression_spdx": "CC-BY-NC-1.0",
+              "from_file": "licenses/cc-by-nc-1.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 8,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_1_0-87be84900f2f0f9ad43b10e1bf06ca0aa33fd3f1",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_1_0-3d67531b-0d19-3a54-a870-ec2530f9c8b2"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 80.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-1.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-1.0",
+      "detected_license_expression_spdx": "CC-BY-NC-1.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-1.0",
+          "license_expression_spdx": "CC-BY-NC-1.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-1.0",
+              "license_expression_spdx": "CC-BY-NC-1.0",
+              "from_file": "licenses/cc-by-nc-1.0/LICENSE",
+              "start_line": 1,
+              "end_line": 75,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 1866,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-1.0_9.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-1.0_9.RULE"
+            }
+          ],
+          "identifier": "cc_by_nc_1_0-1a386a7b-5777-939d-e8be-b059222dec3d"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-2.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-2.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-2.0",
+      "detected_license_expression_spdx": "CC-BY-NC-2.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-2.0",
+          "license_expression_spdx": "CC-BY-NC-2.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-2.0",
+              "license_expression_spdx": "CC-BY-NC-2.0",
+              "from_file": "licenses/cc-by-nc-2.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 8,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_2_0-7ee013a0ba007e59efb8a82897d14acda5a7dc1d",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_2_0-5622da7c-4cce-40f8-89ad-636c5e137ee6"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 80.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-2.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-2.0",
+      "detected_license_expression_spdx": "CC-BY-NC-2.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-2.0",
+          "license_expression_spdx": "CC-BY-NC-2.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-2.0",
+              "license_expression_spdx": "CC-BY-NC-2.0",
+              "from_file": "licenses/cc-by-nc-2.0/LICENSE",
+              "start_line": 1,
+              "end_line": 81,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 2107,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-2.0_7.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-2.0_7.RULE"
+            }
+          ],
+          "identifier": "cc_by_nc_2_0-0ffdc52a-5ef4-0c60-64b5-85584b29fe2f"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-3.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-3.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-3.0",
+      "detected_license_expression_spdx": "CC-BY-NC-3.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-3.0",
+          "license_expression_spdx": "CC-BY-NC-3.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-3.0",
+              "license_expression_spdx": "CC-BY-NC-3.0",
+              "from_file": "licenses/cc-by-nc-3.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 8,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_3_0-29f2e2f9a5d86713dc7b0a28f02d1d3781265081",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_3_0-4170dbaa-9fc0-e2b7-f5d6-fd85eeb6be77"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 80.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-3.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-3.0",
+      "detected_license_expression_spdx": "CC-BY-NC-3.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-3.0",
+          "license_expression_spdx": "CC-BY-NC-3.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-3.0",
+              "license_expression_spdx": "CC-BY-NC-3.0",
+              "from_file": "licenses/cc-by-nc-3.0/LICENSE",
+              "start_line": 1,
+              "end_line": 334,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 3087,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-3.0.LICENSE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/cc-by-nc-3.0.LICENSE"
+            }
+          ],
+          "identifier": "cc_by_nc_3_0-52d38380-102e-7981-ea5e-564f916b62a4"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-4.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-4.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-4.0",
+      "detected_license_expression_spdx": "CC-BY-NC-4.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-4.0",
+          "license_expression_spdx": "CC-BY-NC-4.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-4.0",
+              "license_expression_spdx": "CC-BY-NC-4.0",
+              "from_file": "licenses/cc-by-nc-4.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 8,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_4_0-8e7d62d9d3bd711b811e685cf02e4a19f63715a7",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_4_0-b1d46096-5542-bade-8dca-af79ca43b87f"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 80.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-4.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-4.0",
+      "detected_license_expression_spdx": "CC-BY-NC-4.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-4.0",
+          "license_expression_spdx": "CC-BY-NC-4.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-4.0",
+              "license_expression_spdx": "CC-BY-NC-4.0",
+              "from_file": "licenses/cc-by-nc-4.0/LICENSE",
+              "start_line": 1,
+              "end_line": 158,
+              "matcher": "3-seq",
+              "score": 98.8,
+              "matched_length": 2625,
+              "match_coverage": 98.8,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-4.0_23.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-4.0_23.RULE"
+            }
+          ],
+          "identifier": "cc_by_nc_4_0-5b7e9c69-a4f4-0a2f-2146-856b85a5a600"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-1.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-1.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-nd-1.0",
+      "detected_license_expression_spdx": "CC-BY-NC-ND-1.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-nd-1.0",
+          "license_expression_spdx": "CC-BY-NC-ND-1.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-nd-1.0",
+              "license_expression_spdx": "CC-BY-NC-ND-1.0",
+              "from_file": "licenses/cc-by-nc-nd-1.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 9,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_nd_1_0-effb71fbbac3a30181d7aba22890f75ce6ab8acf",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_nd_1_0-df32c9f0-57c6-1d08-770b-fc6dc1bd9c30"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 81.82,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-1.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-nd-1.0",
+      "detected_license_expression_spdx": "CC-BY-NC-ND-1.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-nd-1.0",
+          "license_expression_spdx": "CC-BY-NC-ND-1.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-nd-1.0",
+              "license_expression_spdx": "CC-BY-NC-ND-1.0",
+              "from_file": "licenses/cc-by-nc-nd-1.0/LICENSE",
+              "start_line": 1,
+              "end_line": 75,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 1728,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-nd-1.0_57.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-nd-1.0_57.RULE"
+            }
+          ],
+          "identifier": "cc_by_nc_nd_1_0-e66515da-4ce2-c626-58e8-45d1007cd9dd"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-2.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-2.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-nd-2.0",
+      "detected_license_expression_spdx": "CC-BY-NC-ND-2.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-nd-2.0",
+          "license_expression_spdx": "CC-BY-NC-ND-2.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-nd-2.0",
+              "license_expression_spdx": "CC-BY-NC-ND-2.0",
+              "from_file": "licenses/cc-by-nc-nd-2.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 9,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_nd_2_0-68733b3d7251d8974e21e2d88fdebc6705639b82",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_nd_2_0-2b866c30-bc46-13cd-3d16-0e481aeb15b7"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 81.82,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-2.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-nd-2.0",
+      "detected_license_expression_spdx": "CC-BY-NC-ND-2.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-nd-2.0",
+          "license_expression_spdx": "CC-BY-NC-ND-2.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-nd-2.0",
+              "license_expression_spdx": "CC-BY-NC-ND-2.0",
+              "from_file": "licenses/cc-by-nc-nd-2.0/LICENSE",
+              "start_line": 1,
+              "end_line": 77,
+              "matcher": "3-seq",
+              "score": 99.95,
+              "matched_length": 1971,
+              "match_coverage": 99.95,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-nd-2.0_22.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-nd-2.0_22.RULE"
+            }
+          ],
+          "identifier": "cc_by_nc_nd_2_0-6b1a83ac-6ff6-1d7c-145d-8cf62ca92e28"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 99.95,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-3.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-3.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-nd-3.0",
+      "detected_license_expression_spdx": "CC-BY-NC-ND-3.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-nd-3.0",
+          "license_expression_spdx": "CC-BY-NC-ND-3.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-nd-3.0",
+              "license_expression_spdx": "CC-BY-NC-ND-3.0",
+              "from_file": "licenses/cc-by-nc-nd-3.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 9,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_nd_3_0-bf1db538a491ed1753aeda9e8ffbced27a976d1f",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_nd_3_0-0a24ca90-b622-bd44-c3af-5938ef00f42c"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 81.82,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-3.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-nd-3.0",
+      "detected_license_expression_spdx": "CC-BY-NC-ND-3.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-nd-3.0",
+          "license_expression_spdx": "CC-BY-NC-ND-3.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-nd-3.0",
+              "license_expression_spdx": "CC-BY-NC-ND-3.0",
+              "from_file": "licenses/cc-by-nc-nd-3.0/LICENSE",
+              "start_line": 1,
+              "end_line": 308,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 2812,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-nd-3.0.LICENSE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/cc-by-nc-nd-3.0.LICENSE"
+            }
+          ],
+          "identifier": "cc_by_nc_nd_3_0-a461347b-a5ae-2d83-83b3-9383118b1828"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-4.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-4.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-nd-4.0",
+      "detected_license_expression_spdx": "CC-BY-NC-ND-4.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-nd-4.0",
+          "license_expression_spdx": "CC-BY-NC-ND-4.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-nd-4.0",
+              "license_expression_spdx": "CC-BY-NC-ND-4.0",
+              "from_file": "licenses/cc-by-nc-nd-4.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 9,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_nd_4_0-77830d01f0543e16f16cab5e7f180f8a218b7773",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_nd_4_0-249ec28f-edb5-5429-9274-69c8654c460c"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 81.82,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-nd-4.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-nd-4.0",
+      "detected_license_expression_spdx": "CC-BY-NC-ND-4.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-nd-4.0",
+          "license_expression_spdx": "CC-BY-NC-ND-4.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-nd-4.0",
+              "license_expression_spdx": "CC-BY-NC-ND-4.0",
+              "from_file": "licenses/cc-by-nc-nd-4.0/LICENSE",
+              "start_line": 1,
+              "end_line": 155,
+              "matcher": "3-seq",
+              "score": 98.78,
+              "matched_length": 2592,
+              "match_coverage": 98.78,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-nd-4.0_53.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-nd-4.0_53.RULE"
+            }
+          ],
+          "identifier": "cc_by_nc_nd_4_0-e8cd36bd-dbe3-7489-145c-91685d905f73"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-1.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-1.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-sa-1.0",
+      "detected_license_expression_spdx": "CC-BY-NC-SA-1.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-sa-1.0",
+          "license_expression_spdx": "CC-BY-NC-SA-1.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-sa-1.0",
+              "license_expression_spdx": "CC-BY-NC-SA-1.0",
+              "from_file": "licenses/cc-by-nc-sa-1.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 9,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_sa_1_0-074d7dc9390f86d34cd1ac32ff2f67496b385898",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_sa_1_0-de6db836-25da-bc5d-23f6-2d8802562e1a"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 81.82,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-1.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-sa-1.0",
+      "detected_license_expression_spdx": "CC-BY-NC-SA-1.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-sa-1.0",
+          "license_expression_spdx": "CC-BY-NC-SA-1.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-sa-1.0",
+              "license_expression_spdx": "CC-BY-NC-SA-1.0",
+              "from_file": "licenses/cc-by-nc-sa-1.0/LICENSE",
+              "start_line": 1,
+              "end_line": 83,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 2045,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-sa-1.0_15.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-sa-1.0_15.RULE"
+            }
+          ],
+          "identifier": "cc_by_nc_sa_1_0-ed9b5db8-807e-7251-7bbc-de1eb7e72454"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-2.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-2.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-sa-2.0",
+      "detected_license_expression_spdx": "CC-BY-NC-SA-2.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-sa-2.0",
+          "license_expression_spdx": "CC-BY-NC-SA-2.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-sa-2.0",
+              "license_expression_spdx": "CC-BY-NC-SA-2.0",
+              "from_file": "licenses/cc-by-nc-sa-2.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 9,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_sa_2_0-eafc02ce43b4f59a4b7356d0614c87ce8d84ad73",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_sa_2_0-18892dd9-79bf-cc62-debe-52c29485ec0d"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 81.82,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-2.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-sa-2.0",
+      "detected_license_expression_spdx": "CC-BY-NC-SA-2.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-sa-2.0",
+          "license_expression_spdx": "CC-BY-NC-SA-2.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-sa-2.0",
+              "license_expression_spdx": "CC-BY-NC-SA-2.0",
+              "from_file": "licenses/cc-by-nc-sa-2.0/LICENSE",
+              "start_line": 1,
+              "end_line": 87,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 2351,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-sa-2.0_23.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-sa-2.0_23.RULE"
+            }
+          ],
+          "identifier": "cc_by_nc_sa_2_0-33227f8b-dae8-81a9-ba18-f22c59d92590"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-3.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-3.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-sa-3.0",
+      "detected_license_expression_spdx": "CC-BY-NC-SA-3.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-sa-3.0",
+          "license_expression_spdx": "CC-BY-NC-SA-3.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-sa-3.0",
+              "license_expression_spdx": "CC-BY-NC-SA-3.0",
+              "from_file": "licenses/cc-by-nc-sa-3.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 9,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_sa_3_0-9863438554f5078c6a6cec9f7a9954fa48850bca",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_sa_3_0-b8a97bae-7bb0-f1bc-c125-42a375f28ffd"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 81.82,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-3.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-sa-3.0",
+      "detected_license_expression_spdx": "CC-BY-NC-SA-3.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-sa-3.0",
+          "license_expression_spdx": "CC-BY-NC-SA-3.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-sa-3.0",
+              "license_expression_spdx": "CC-BY-NC-SA-3.0",
+              "from_file": "licenses/cc-by-nc-sa-3.0/LICENSE",
+              "start_line": 1,
+              "end_line": 360,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 3362,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-sa-3.0.LICENSE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/cc-by-nc-sa-3.0.LICENSE"
+            }
+          ],
+          "identifier": "cc_by_nc_sa_3_0-a217a7fb-393a-ebcd-76f4-99547a525b0c"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-4.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-4.0/index.js",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-sa-4.0",
+      "detected_license_expression_spdx": "CC-BY-NC-SA-4.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-sa-4.0",
+          "license_expression_spdx": "CC-BY-NC-SA-4.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-sa-4.0",
+              "license_expression_spdx": "CC-BY-NC-SA-4.0",
+              "from_file": "licenses/cc-by-nc-sa-4.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 9,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-cc_by_nc_sa_4_0-1e6d2630c722f81aac55417aee43a670457a7e28",
+              "rule_url": null
+            }
+          ],
+          "identifier": "cc_by_nc_sa_4_0-964b4d0b-3ff0-c9bb-2b2c-2eb90ca12320"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 81.82,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/cc-by-nc-sa-4.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "cc-by-nc-sa-4.0",
+      "detected_license_expression_spdx": "CC-BY-NC-SA-4.0",
+      "license_detections": [
+        {
+          "license_expression": "cc-by-nc-sa-4.0",
+          "license_expression_spdx": "CC-BY-NC-SA-4.0",
+          "matches": [
+            {
+              "license_expression": "cc-by-nc-sa-4.0",
+              "license_expression_spdx": "CC-BY-NC-SA-4.0",
+              "from_file": "licenses/cc-by-nc-sa-4.0/LICENSE",
+              "start_line": 1,
+              "end_line": 170,
+              "matcher": "3-seq",
+              "score": 98.88,
+              "matched_length": 2829,
+              "match_coverage": 98.88,
+              "rule_relevance": 100,
+              "rule_identifier": "cc-by-nc-sa-4.0_23.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-nc-sa-4.0_23.RULE"
+            }
+          ],
+          "identifier": "cc_by_nc_sa_4_0-c037ca8a-89b6-bdd7-7f77-a628d5a8ea72"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/commons-clause",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/commons-clause/index.js",
+      "type": "file",
+      "detected_license_expression": "gpl-3.0 WITH unknown-spdx",
+      "detected_license_expression_spdx": "GPL-3.0-only WITH LicenseRef-scancode-unknown-spdx",
+      "license_detections": [
+        {
+          "license_expression": "gpl-3.0 WITH unknown-spdx",
+          "license_expression_spdx": "GPL-3.0-only WITH LicenseRef-scancode-unknown-spdx",
+          "matches": [
+            {
+              "license_expression": "gpl-3.0 WITH unknown-spdx",
+              "license_expression_spdx": "GPL-3.0-only WITH LicenseRef-scancode-unknown-spdx",
+              "from_file": "licenses/commons-clause/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 10,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-gpl_3_0_with_unknown_spdx-0cb48f7e560705ea9652b338b10091ec9e3f239d",
+              "rule_url": null
+            }
+          ],
+          "identifier": "gpl_3_0_with_unknown_spdx-6aa737e2-0d02-1b6c-4b5f-b553846a2948"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 83.33,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/commons-clause/LICENSE",
+      "type": "file",
+      "detected_license_expression": "(commons-clause AND apache-2.0) AND gpl-3.0",
+      "detected_license_expression_spdx": "(LicenseRef-scancode-commons-clause AND Apache-2.0) AND GPL-3.0-only",
+      "license_detections": [
+        {
+          "license_expression": "commons-clause AND apache-2.0",
+          "license_expression_spdx": "LicenseRef-scancode-commons-clause AND Apache-2.0",
+          "matches": [
+            {
+              "license_expression": "commons-clause",
+              "license_expression_spdx": "LicenseRef-scancode-commons-clause",
+              "from_file": "licenses/commons-clause/LICENSE",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "commons-clause_6.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/commons-clause_6.RULE"
+            },
+            {
+              "license_expression": "commons-clause",
+              "license_expression_spdx": "LicenseRef-scancode-commons-clause",
+              "from_file": "licenses/commons-clause/LICENSE",
+              "start_line": 3,
+              "end_line": 9,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 134,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "commons-clause_5.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/commons-clause_5.RULE"
+            },
+            {
+              "license_expression": "apache-2.0",
+              "license_expression_spdx": "Apache-2.0",
+              "from_file": "licenses/commons-clause/LICENSE",
+              "start_line": 12,
+              "end_line": 12,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 3,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx_license_id_apache-2.0_for_apache-2.0.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/spdx_license_id_apache-2.0_for_apache-2.0.RULE"
+            }
+          ],
+          "identifier": "commons_clause_and_apache_2_0-f2d18a7d-3d52-0ef7-cbe3-15e21b4ae465"
+        },
+        {
+          "license_expression": "gpl-3.0",
+          "license_expression_spdx": "GPL-3.0-only",
+          "matches": [
+            {
+              "license_expression": "gpl-3.0",
+              "license_expression_spdx": "GPL-3.0-only",
+              "from_file": "licenses/commons-clause/LICENSE",
+              "start_line": 17,
+              "end_line": 248,
+              "matcher": "3-seq",
+              "score": 99.98,
+              "matched_length": 5513,
+              "match_coverage": 99.98,
+              "rule_relevance": 100,
+              "rule_identifier": "gpl-3.0_331.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-3.0_331.RULE"
+            }
+          ],
+          "identifier": "gpl_3_0-58db94b7-9132-4d6e-1d4e-865d746fdc86"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 99.66,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 2007 Free Software Foundation, Inc. https://fsf.org",
+          "start_line": 20,
+          "end_line": 20
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Free Software Foundation, Inc.",
+          "start_line": 20,
+          "end_line": 20
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/copyright-only",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/copyright-only/main.js",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 2026 Company X.",
+          "start_line": 1,
+          "end_line": 1
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Company X.",
+          "start_line": 1,
+          "end_line": 1
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/elastic-2.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/elastic-2.0/index.js",
+      "type": "file",
+      "detected_license_expression": "elastic-license-v2",
+      "detected_license_expression_spdx": "Elastic-2.0",
+      "license_detections": [
+        {
+          "license_expression": "elastic-license-v2",
+          "license_expression_spdx": "Elastic-2.0",
+          "matches": [
+            {
+              "license_expression": "elastic-license-v2",
+              "license_expression_spdx": "Elastic-2.0",
+              "from_file": "licenses/elastic-2.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 6,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-elastic_license_v2-88b83cb202e32b43b9b03d3bd6ade7740efe7753",
+              "rule_url": null
+            }
+          ],
+          "identifier": "elastic_license_v2-f414e652-bc4d-e69c-b3b5-170b6310f76e"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 75.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/elastic-2.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "elastic-license-v2",
+      "detected_license_expression_spdx": "Elastic-2.0",
+      "license_detections": [
+        {
+          "license_expression": "elastic-license-v2",
+          "license_expression_spdx": "Elastic-2.0",
+          "matches": [
+            {
+              "license_expression": "elastic-license-v2",
+              "license_expression_spdx": "Elastic-2.0",
+              "from_file": "licenses/elastic-2.0/LICENSE",
+              "start_line": 1,
+              "end_line": 93,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 618,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "elastic-license-v2.LICENSE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/elastic-license-v2.LICENSE"
+            }
+          ],
+          "identifier": "elastic_license_v2-bf70c671-10ac-669e-5fcf-d3bf9b91adbf"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/gpl-1.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/gpl-1.0/index.js",
+      "type": "file",
+      "detected_license_expression": "gpl-1.0",
+      "detected_license_expression_spdx": "GPL-1.0-only",
+      "license_detections": [
+        {
+          "license_expression": "gpl-1.0",
+          "license_expression_spdx": "GPL-1.0-only",
+          "matches": [
+            {
+              "license_expression": "gpl-1.0",
+              "license_expression_spdx": "GPL-1.0-only",
+              "from_file": "licenses/gpl-1.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 7,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-gpl_1_0-aa125f3fbd6054aff4fa1cb1453610bfac8eea4e",
+              "rule_url": null
+            }
+          ],
+          "identifier": "gpl_1_0-2a1eca0f-1482-2771-0d21-dee5c9ab7c9c"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 77.78,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/gpl-1.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "gpl-1.0",
+      "detected_license_expression_spdx": "GPL-1.0-only",
+      "license_detections": [
+        {
+          "license_expression": "gpl-1.0",
+          "license_expression_spdx": "GPL-1.0-only",
+          "matches": [
+            {
+              "license_expression": "gpl-1.0",
+              "license_expression_spdx": "GPL-1.0-only",
+              "from_file": "licenses/gpl-1.0/LICENSE",
+              "start_line": 1,
+              "end_line": 100,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 2036,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "gpl-1.0_11.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-1.0_11.RULE"
+            }
+          ],
+          "identifier": "gpl_1_0-62f5358a-a557-dd0c-9f35-4a1296da2180"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 1989 Free Software Foundation, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "copyright": "copyrighted by the Free Software Foundation",
+          "start_line": 62,
+          "end_line": 62
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Free Software Foundation, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "holder": "the Free Software Foundation",
+          "start_line": 62,
+          "end_line": 62
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/gpl-2.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/gpl-2.0/index.js",
+      "type": "file",
+      "detected_license_expression": "gpl-2.0",
+      "detected_license_expression_spdx": "GPL-2.0-only",
+      "license_detections": [
+        {
+          "license_expression": "gpl-2.0",
+          "license_expression_spdx": "GPL-2.0-only",
+          "matches": [
+            {
+              "license_expression": "gpl-2.0",
+              "license_expression_spdx": "GPL-2.0-only",
+              "from_file": "licenses/gpl-2.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 7,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-gpl_2_0-e88b9a258705d17d2793f8656a82f7fa410ab4c4",
+              "rule_url": null
+            }
+          ],
+          "identifier": "gpl_2_0-fd0f6d02-c1e9-67cc-bf77-3074c3e4340d"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 77.78,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/gpl-2.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "gpl-2.0",
+      "detected_license_expression_spdx": "GPL-2.0-only",
+      "license_detections": [
+        {
+          "license_expression": "gpl-2.0",
+          "license_expression_spdx": "GPL-2.0-only",
+          "matches": [
+            {
+              "license_expression": "gpl-2.0",
+              "license_expression_spdx": "GPL-2.0-only",
+              "from_file": "licenses/gpl-2.0/LICENSE",
+              "start_line": 1,
+              "end_line": 117,
+              "matcher": "3-seq",
+              "score": 98.22,
+              "matched_length": 2875,
+              "match_coverage": 98.22,
+              "rule_relevance": 100,
+              "rule_identifier": "gpl-2.0.SPDX.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-2.0.SPDX.RULE"
+            }
+          ],
+          "identifier": "gpl_2_0-a1a05dc2-c65f-bb84-fa0f-d168c9377592"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 1989, 1991 Free Software Foundation, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "copyright": "copyrighted by the Free Software Foundation",
+          "start_line": 83,
+          "end_line": 83
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Free Software Foundation, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "holder": "the Free Software Foundation",
+          "start_line": 83,
+          "end_line": 83
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/gpl-3.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/gpl-3.0/index.js",
+      "type": "file",
+      "detected_license_expression": "gpl-3.0",
+      "detected_license_expression_spdx": "GPL-3.0-only",
+      "license_detections": [
+        {
+          "license_expression": "gpl-3.0",
+          "license_expression_spdx": "GPL-3.0-only",
+          "matches": [
+            {
+              "license_expression": "gpl-3.0",
+              "license_expression_spdx": "GPL-3.0-only",
+              "from_file": "licenses/gpl-3.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 7,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "gpl-3.0_623.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-3.0_623.RULE"
+            }
+          ],
+          "identifier": "gpl_3_0-e39f7784-6450-5675-b07b-42d9f930f54c"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 77.78,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/gpl-3.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "gpl-3.0",
+      "detected_license_expression_spdx": "GPL-3.0-only",
+      "license_detections": [
+        {
+          "license_expression": "gpl-3.0",
+          "license_expression_spdx": "GPL-3.0-only",
+          "matches": [
+            {
+              "license_expression": "gpl-3.0",
+              "license_expression_spdx": "GPL-3.0-only",
+              "from_file": "licenses/gpl-3.0/LICENSE",
+              "start_line": 1,
+              "end_line": 232,
+              "matcher": "3-seq",
+              "score": 99.98,
+              "matched_length": 5513,
+              "match_coverage": 99.98,
+              "rule_relevance": 100,
+              "rule_identifier": "gpl-3.0_331.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-3.0_331.RULE"
+            }
+          ],
+          "identifier": "gpl_3_0-58db94b7-9132-4d6e-1d4e-865d746fdc86"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 2007 Free Software Foundation, Inc. https://fsf.org",
+          "start_line": 4,
+          "end_line": 4
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Free Software Foundation, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/lgpl-2.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/lgpl-2.0/index.js",
+      "type": "file",
+      "detected_license_expression": "lgpl-2.0",
+      "detected_license_expression_spdx": "LGPL-2.0-only",
+      "license_detections": [
+        {
+          "license_expression": "lgpl-2.0",
+          "license_expression_spdx": "LGPL-2.0-only",
+          "matches": [
+            {
+              "license_expression": "lgpl-2.0",
+              "license_expression_spdx": "LGPL-2.0-only",
+              "from_file": "licenses/lgpl-2.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 7,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-lgpl_2_0-d05347c3d8f735e7e6dc1e4507f99e4bdfcc6eaf",
+              "rule_url": null
+            }
+          ],
+          "identifier": "lgpl_2_0-f39a1e16-fb0a-6311-a3ae-6367026f830c"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 77.78,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/lgpl-2.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "lgpl-2.0",
+      "detected_license_expression_spdx": "LGPL-2.0-only",
+      "license_detections": [
+        {
+          "license_expression": "lgpl-2.0",
+          "license_expression_spdx": "LGPL-2.0-only",
+          "matches": [
+            {
+              "license_expression": "lgpl-2.0",
+              "license_expression_spdx": "LGPL-2.0-only",
+              "from_file": "licenses/lgpl-2.0/LICENSE",
+              "start_line": 1,
+              "end_line": 175,
+              "matcher": "3-seq",
+              "score": 99.93,
+              "matched_length": 4099,
+              "match_coverage": 99.93,
+              "rule_relevance": 100,
+              "rule_identifier": "lgpl-2.0.LICENSE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/lgpl-2.0.LICENSE"
+            }
+          ],
+          "identifier": "lgpl_2_0-16072789-46b3-e77c-70c1-9cc5ffed737b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 99.93,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 1991 Free Software Foundation, Inc.",
+          "start_line": 5,
+          "end_line": 5
+        },
+        {
+          "copyright": "copyrighted by the Free Software Foundation",
+          "start_line": 139,
+          "end_line": 139
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Free Software Foundation, Inc.",
+          "start_line": 5,
+          "end_line": 5
+        },
+        {
+          "holder": "the Free Software Foundation",
+          "start_line": 139,
+          "end_line": 139
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/lgpl-2.1",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/lgpl-2.1/index.js",
+      "type": "file",
+      "detected_license_expression": "lgpl-2.1",
+      "detected_license_expression_spdx": "LGPL-2.1-only",
+      "license_detections": [
+        {
+          "license_expression": "lgpl-2.1",
+          "license_expression_spdx": "LGPL-2.1-only",
+          "matches": [
+            {
+              "license_expression": "lgpl-2.1",
+              "license_expression_spdx": "LGPL-2.1-only",
+              "from_file": "licenses/lgpl-2.1/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 7,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-lgpl_2_1-5ac4a4f6a6157d04110c833eb4f0e1baa4159d93",
+              "rule_url": null
+            }
+          ],
+          "identifier": "lgpl_2_1-b13ead78-f1df-1d3c-d57d-4c3385f5ac37"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 77.78,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/lgpl-2.1/LICENSE",
+      "type": "file",
+      "detected_license_expression": "lgpl-2.1",
+      "detected_license_expression_spdx": "LGPL-2.1-only",
+      "license_detections": [
+        {
+          "license_expression": "lgpl-2.1",
+          "license_expression_spdx": "LGPL-2.1-only",
+          "matches": [
+            {
+              "license_expression": "lgpl-2.1",
+              "license_expression_spdx": "LGPL-2.1-only",
+              "from_file": "licenses/lgpl-2.1/LICENSE",
+              "start_line": 1,
+              "end_line": 176,
+              "matcher": "3-seq",
+              "score": 99.98,
+              "matched_length": 4287,
+              "match_coverage": 99.98,
+              "rule_relevance": 100,
+              "rule_identifier": "lgpl-2.1.LICENSE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/lgpl-2.1.LICENSE"
+            }
+          ],
+          "identifier": "lgpl_2_1-e457a7a6-f80b-8bc4-8867-0a1b3a191022"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 99.98,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 1991, 1999 Free Software Foundation, Inc.",
+          "start_line": 5,
+          "end_line": 5
+        },
+        {
+          "copyright": "copyrighted by the Free Software Foundation",
+          "start_line": 143,
+          "end_line": 143
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Free Software Foundation, Inc.",
+          "start_line": 5,
+          "end_line": 5
+        },
+        {
+          "holder": "the Free Software Foundation",
+          "start_line": 143,
+          "end_line": 143
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/lgpl-3.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/lgpl-3.0/index.js",
+      "type": "file",
+      "detected_license_expression": "lgpl-3.0",
+      "detected_license_expression_spdx": "LGPL-3.0-only",
+      "license_detections": [
+        {
+          "license_expression": "lgpl-3.0",
+          "license_expression_spdx": "LGPL-3.0-only",
+          "matches": [
+            {
+              "license_expression": "lgpl-3.0",
+              "license_expression_spdx": "LGPL-3.0-only",
+              "from_file": "licenses/lgpl-3.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 7,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-lgpl_3_0-cc6b5087c364ace9660229d7cebfe4720c2a8fef",
+              "rule_url": null
+            }
+          ],
+          "identifier": "lgpl_3_0-8bb831bb-5b6f-bfa7-b09f-9cbcc1c8c1f6"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 77.78,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/lgpl-3.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "lgpl-3.0 AND gpl-3.0",
+      "detected_license_expression_spdx": "LGPL-3.0-only AND GPL-3.0-only",
+      "license_detections": [
+        {
+          "license_expression": "lgpl-3.0 AND gpl-3.0",
+          "license_expression_spdx": "LGPL-3.0-only AND GPL-3.0-only",
+          "matches": [
+            {
+              "license_expression": "lgpl-3.0",
+              "license_expression_spdx": "LGPL-3.0-only",
+              "from_file": "licenses/lgpl-3.0/LICENSE",
+              "start_line": 1,
+              "end_line": 71,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 1194,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "lgpl-3.0_prep.ai.mit.edu.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/lgpl-3.0_prep.ai.mit.edu.RULE"
+            },
+            {
+              "license_expression": "gpl-3.0",
+              "license_expression_spdx": "GPL-3.0-only",
+              "from_file": "licenses/lgpl-3.0/LICENSE",
+              "start_line": 73,
+              "end_line": 304,
+              "matcher": "3-seq",
+              "score": 98.24,
+              "matched_length": 5513,
+              "match_coverage": 98.24,
+              "rule_relevance": 100,
+              "rule_identifier": "gpl-3.0.SPDX.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-3.0.SPDX.RULE"
+            }
+          ],
+          "identifier": "lgpl_3_0_and_gpl_3_0-5c9210a0-ee93-147e-a6fc-fcb158a3a01f"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 2007 Free Software Foundation, Inc. http://fsf.org",
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "copyright": "Copyright (c) 2007 Free Software Foundation, Inc. http://fsf.org",
+          "start_line": 76,
+          "end_line": 76
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Free Software Foundation, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "holder": "Free Software Foundation, Inc.",
+          "start_line": 76,
+          "end_line": 76
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/mpl-1.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/mpl-1.0/index.js",
+      "type": "file",
+      "detected_license_expression": "mpl-1.0",
+      "detected_license_expression_spdx": "MPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "mpl-1.0",
+          "license_expression_spdx": "MPL-1.0",
+          "matches": [
+            {
+              "license_expression": "mpl-1.0",
+              "license_expression_spdx": "MPL-1.0",
+              "from_file": "licenses/mpl-1.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 6,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-mpl_1_0-0252835003cc921870d0f28ac3243910cfde352a",
+              "rule_url": null
+            }
+          ],
+          "identifier": "mpl_1_0-76914103-9192-6f3f-d1d2-b83b1ce67393"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 75.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/mpl-1.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "mpl-1.0",
+      "detected_license_expression_spdx": "MPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "mpl-1.0",
+          "license_expression_spdx": "MPL-1.0",
+          "matches": [
+            {
+              "license_expression": "mpl-1.0",
+              "license_expression_spdx": "MPL-1.0",
+              "from_file": "licenses/mpl-1.0/LICENSE",
+              "start_line": 1,
+              "end_line": 123,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 2853,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "mpl-1.0.LICENSE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/mpl-1.0.LICENSE"
+            }
+          ],
+          "identifier": "mpl_1_0-63bb33b6-1d01-be2d-ec6d-31a617eb69ce"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/mpl-1.1",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/mpl-1.1/index.js",
+      "type": "file",
+      "detected_license_expression": "mpl-1.1",
+      "detected_license_expression_spdx": "MPL-1.1",
+      "license_detections": [
+        {
+          "license_expression": "mpl-1.1",
+          "license_expression_spdx": "MPL-1.1",
+          "matches": [
+            {
+              "license_expression": "mpl-1.1",
+              "license_expression_spdx": "MPL-1.1",
+              "from_file": "licenses/mpl-1.1/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 6,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-mpl_1_1-b6cc65d7c0590a42d3d1b739647caf7e1b60ea00",
+              "rule_url": null
+            }
+          ],
+          "identifier": "mpl_1_1-786736bf-680f-3b13-2dd1-a5bf473f081f"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 75.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/mpl-1.1/LICENSE",
+      "type": "file",
+      "detected_license_expression": "mpl-1.1",
+      "detected_license_expression_spdx": "MPL-1.1",
+      "license_detections": [
+        {
+          "license_expression": "mpl-1.1",
+          "license_expression_spdx": "MPL-1.1",
+          "matches": [
+            {
+              "license_expression": "mpl-1.1",
+              "license_expression_spdx": "MPL-1.1",
+              "from_file": "licenses/mpl-1.1/LICENSE",
+              "start_line": 1,
+              "end_line": 143,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 3716,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "mpl-1.1_73.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/mpl-1.1_73.RULE"
+            }
+          ],
+          "identifier": "mpl_1_1-2713b525-630a-d8a7-c0b4-3fa4772a4f29"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/mpl-2.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/mpl-2.0/index.js",
+      "type": "file",
+      "detected_license_expression": "mpl-2.0",
+      "detected_license_expression_spdx": "MPL-2.0",
+      "license_detections": [
+        {
+          "license_expression": "mpl-2.0",
+          "license_expression_spdx": "MPL-2.0",
+          "matches": [
+            {
+              "license_expression": "mpl-2.0",
+              "license_expression_spdx": "MPL-2.0",
+              "from_file": "licenses/mpl-2.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 6,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-mpl_2_0-22d80edb3c724e3543a8fc464dcf28e34d01ce43",
+              "rule_url": null
+            }
+          ],
+          "identifier": "mpl_2_0-3d47bae7-1830-f55f-2046-c4c0017f6862"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 75.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/mpl-2.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "mpl-2.0",
+      "detected_license_expression_spdx": "MPL-2.0",
+      "license_detections": [
+        {
+          "license_expression": "mpl-2.0",
+          "license_expression_spdx": "MPL-2.0",
+          "matches": [
+            {
+              "license_expression": "mpl-2.0",
+              "license_expression_spdx": "MPL-2.0",
+              "from_file": "licenses/mpl-2.0/LICENSE",
+              "start_line": 1,
+              "end_line": 373,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 2371,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "mpl-2.0_10.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/mpl-2.0_10.RULE"
+            }
+          ],
+          "identifier": "mpl_2_0-7736922e-369a-d196-7cb1-ad96cd805ee8"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/proprietary",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/proprietary/index.js",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [
+        {
+          "license_expression": "proprietary-license",
+          "license_expression_spdx": "LicenseRef-scancode-proprietary-license",
+          "from_file": "licenses/proprietary/index.js",
+          "start_line": 1,
+          "end_line": 1,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "license-clue_proprietary-license_2.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/license-clue_proprietary-license_2.RULE"
+        }
+      ],
+      "percentage_of_license_text": 28.57,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/proprietary/LICENSE",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 2026 Company X.",
+          "start_line": 1,
+          "end_line": 1
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Company X.",
+          "start_line": 1,
+          "end_line": 1
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/sspl-1.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/sspl-1.0/index.js",
+      "type": "file",
+      "detected_license_expression": "mongodb-sspl-1.0",
+      "detected_license_expression_spdx": "SSPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "mongodb-sspl-1.0",
+          "license_expression_spdx": "SSPL-1.0",
+          "matches": [
+            {
+              "license_expression": "mongodb-sspl-1.0",
+              "license_expression_spdx": "SSPL-1.0",
+              "from_file": "licenses/sspl-1.0/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 6,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-mongodb_sspl_1_0-fb55b3ec37eac327dfa62763a2ec7321aab4be0b",
+              "rule_url": null
+            }
+          ],
+          "identifier": "mongodb_sspl_1_0-79781f9e-6083-62c3-e3f2-4918d7068da7"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 75.0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/sspl-1.0/LICENSE",
+      "type": "file",
+      "detected_license_expression": "mongodb-sspl-1.0",
+      "detected_license_expression_spdx": "SSPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "mongodb-sspl-1.0",
+          "license_expression_spdx": "SSPL-1.0",
+          "matches": [
+            {
+              "license_expression": "mongodb-sspl-1.0",
+              "license_expression_spdx": "SSPL-1.0",
+              "from_file": "licenses/sspl-1.0/LICENSE",
+              "start_line": 1,
+              "end_line": 557,
+              "matcher": "3-seq",
+              "score": 99.98,
+              "matched_length": 4611,
+              "match_coverage": 99.98,
+              "rule_relevance": 100,
+              "rule_identifier": "mongodb-sspl-1.0.LICENSE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/mongodb-sspl-1.0.LICENSE"
+            }
+          ],
+          "identifier": "mongodb_sspl_1_0-017800d3-f073-9968-6974-00e10eb0b22e"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 99.98,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 2018 MongoDB, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        }
+      ],
+      "holders": [
+        {
+          "holder": "MongoDB, Inc.",
+          "start_line": 4,
+          "end_line": 4
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/wtfpl",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/wtfpl/index.js",
+      "type": "file",
+      "detected_license_expression": "wtfpl-2.0",
+      "detected_license_expression_spdx": "WTFPL",
+      "license_detections": [
+        {
+          "license_expression": "wtfpl-2.0",
+          "license_expression_spdx": "WTFPL",
+          "matches": [
+            {
+              "license_expression": "wtfpl-2.0",
+              "license_expression_spdx": "WTFPL",
+              "from_file": "licenses/wtfpl/index.js",
+              "start_line": 1,
+              "end_line": 1,
+              "matcher": "1-spdx-id",
+              "score": 100.0,
+              "matched_length": 4,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "spdx-license-identifier-wtfpl_2_0-0818fcfe5459866995b871855dd158a8a2062112",
+              "rule_url": null
+            }
+          ],
+          "identifier": "wtfpl_2_0-5ace3613-8fb2-6f53-8477-4a7a5357eeb1"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 66.67,
+      "copyrights": [],
+      "holders": [],
+      "authors": [],
+      "scan_errors": []
+    },
+    {
+      "path": "licenses/wtfpl/LICENSE",
+      "type": "file",
+      "detected_license_expression": "wtfpl-2.0",
+      "detected_license_expression_spdx": "WTFPL",
+      "license_detections": [
+        {
+          "license_expression": "wtfpl-2.0",
+          "license_expression_spdx": "WTFPL",
+          "matches": [
+            {
+              "license_expression": "wtfpl-2.0",
+              "license_expression_spdx": "WTFPL",
+              "from_file": "licenses/wtfpl/LICENSE",
+              "start_line": 1,
+              "end_line": 11,
+              "matcher": "1-hash",
+              "score": 100.0,
+              "matched_length": 75,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "wtfpl-2.0.SPDX.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/wtfpl-2.0.SPDX.RULE"
+            }
+          ],
+          "identifier": "wtfpl_2_0-fdd2a9c6-48b0-ad6d-8f05-125cc741187f"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 100.0,
+      "copyrights": [
+        {
+          "copyright": "Copyright (c) 2004 Sam Hocevar <sam@hocevar.net>",
+          "start_line": 4,
+          "end_line": 4
+        }
+      ],
+      "holders": [
+        {
+          "holder": "Sam Hocevar",
+          "start_line": 4,
+          "end_line": 4
+        }
+      ],
+      "authors": [],
+      "scan_errors": []
+    }
+  ]
+}

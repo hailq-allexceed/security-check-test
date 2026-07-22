@@ -1,0 +1,361 @@
+[
+  {
+    "path": "licenses/agpl-1.0/LICENSE",
+    "expected_license_expression": "agpl-1.0",
+    "expected_license_expression_spdx": "AGPL-1.0-only",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/agpl-1.0/index.js",
+    "expected_license_expression": "agpl-1.0",
+    "expected_license_expression_spdx": "AGPL-1.0-only",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/agpl-3.0/LICENSE",
+    "expected_license_expression": "agpl-3.0",
+    "expected_license_expression_spdx": "AGPL-3.0-only",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/agpl-3.0/index.js",
+    "expected_license_expression": "agpl-3.0",
+    "expected_license_expression_spdx": "AGPL-3.0-only",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/busl-1.1/LICENSE",
+    "expected_license_expression": "bsl-1.1",
+    "expected_license_expression_spdx": "BUSL-1.1",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/busl-1.1/index.js",
+    "expected_license_expression": "bsl-1.1",
+    "expected_license_expression_spdx": "BUSL-1.1",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-1.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-1.0",
+    "expected_license_expression_spdx": "CC-BY-NC-1.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-1.0/index.js",
+    "expected_license_expression": "cc-by-nc-1.0",
+    "expected_license_expression_spdx": "CC-BY-NC-1.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-2.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-2.0",
+    "expected_license_expression_spdx": "CC-BY-NC-2.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-2.0/index.js",
+    "expected_license_expression": "cc-by-nc-2.0",
+    "expected_license_expression_spdx": "CC-BY-NC-2.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-3.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-3.0",
+    "expected_license_expression_spdx": "CC-BY-NC-3.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-3.0/index.js",
+    "expected_license_expression": "cc-by-nc-3.0",
+    "expected_license_expression_spdx": "CC-BY-NC-3.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-4.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-4.0",
+    "expected_license_expression_spdx": "CC-BY-NC-4.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-4.0/index.js",
+    "expected_license_expression": "cc-by-nc-4.0",
+    "expected_license_expression_spdx": "CC-BY-NC-4.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-nd-1.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-nd-1.0",
+    "expected_license_expression_spdx": "CC-BY-NC-ND-1.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-nd-1.0/index.js",
+    "expected_license_expression": "cc-by-nc-nd-1.0",
+    "expected_license_expression_spdx": "CC-BY-NC-ND-1.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-nd-2.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-nd-2.0",
+    "expected_license_expression_spdx": "CC-BY-NC-ND-2.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-nd-2.0/index.js",
+    "expected_license_expression": "cc-by-nc-nd-2.0",
+    "expected_license_expression_spdx": "CC-BY-NC-ND-2.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-nd-3.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-nd-3.0",
+    "expected_license_expression_spdx": "CC-BY-NC-ND-3.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-nd-3.0/index.js",
+    "expected_license_expression": "cc-by-nc-nd-3.0",
+    "expected_license_expression_spdx": "CC-BY-NC-ND-3.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-nd-4.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-nd-4.0",
+    "expected_license_expression_spdx": "CC-BY-NC-ND-4.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-nd-4.0/index.js",
+    "expected_license_expression": "cc-by-nc-nd-4.0",
+    "expected_license_expression_spdx": "CC-BY-NC-ND-4.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-sa-1.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-sa-1.0",
+    "expected_license_expression_spdx": "CC-BY-NC-SA-1.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-sa-1.0/index.js",
+    "expected_license_expression": "cc-by-nc-sa-1.0",
+    "expected_license_expression_spdx": "CC-BY-NC-SA-1.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-sa-2.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-sa-2.0",
+    "expected_license_expression_spdx": "CC-BY-NC-SA-2.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-sa-2.0/index.js",
+    "expected_license_expression": "cc-by-nc-sa-2.0",
+    "expected_license_expression_spdx": "CC-BY-NC-SA-2.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-sa-3.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-sa-3.0",
+    "expected_license_expression_spdx": "CC-BY-NC-SA-3.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-sa-3.0/index.js",
+    "expected_license_expression": "cc-by-nc-sa-3.0",
+    "expected_license_expression_spdx": "CC-BY-NC-SA-3.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-sa-4.0/LICENSE",
+    "expected_license_expression": "cc-by-nc-sa-4.0",
+    "expected_license_expression_spdx": "CC-BY-NC-SA-4.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/cc-by-nc-sa-4.0/index.js",
+    "expected_license_expression": "cc-by-nc-sa-4.0",
+    "expected_license_expression_spdx": "CC-BY-NC-SA-4.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/commons-clause/LICENSE",
+    "expected_license_expression": "(commons-clause AND apache-2.0) AND gpl-3.0",
+    "expected_license_expression_spdx": "(LicenseRef-scancode-commons-clause AND Apache-2.0) AND GPL-3.0-only",
+    "expected_copyright_detected": true,
+    "note": "compound expression: ScanCode matches Commons Clause text, an incidental 'Apache 2.0' string in the license's fill-in-the-blank fields, and the embedded GPL-3.0 text, combining them as '(commons-clause AND apache-2.0) AND gpl-3.0'. Treat partial match on gpl-3.0 and commons-clause as pass."
+  },
+  {
+    "path": "licenses/commons-clause/index.js",
+    "expected_license_expression": "gpl-3.0 WITH unknown-spdx",
+    "expected_license_expression_spdx": "GPL-3.0-only WITH LicenseRef-scancode-unknown-spdx",
+    "expected_copyright_detected": false,
+    "note": "SPDX header 'GPL-3.0-only WITH Commons-Clause' uses 'Commons-Clause' as a WITH-exception, which is not a recognized SPDX exception id, so ScanCode reports 'gpl-3.0 WITH unknown-spdx'. Treat partial match on gpl-3.0 as pass."
+  },
+  {
+    "path": "licenses/copyright-only/main.js",
+    "expected_license_expression": null,
+    "expected_license_expression_spdx": null,
+    "expected_copyright_detected": true,
+    "note": "file has only a copyright header, no license text at all. Expected result is license: null / no license detection, but copyright: detected."
+  },
+  {
+    "path": "licenses/elastic-2.0/LICENSE",
+    "expected_license_expression": "elastic-license-v2",
+    "expected_license_expression_spdx": "Elastic-2.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/elastic-2.0/index.js",
+    "expected_license_expression": "elastic-license-v2",
+    "expected_license_expression_spdx": "Elastic-2.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/gpl-1.0/LICENSE",
+    "expected_license_expression": "gpl-1.0",
+    "expected_license_expression_spdx": "GPL-1.0-only",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/gpl-1.0/index.js",
+    "expected_license_expression": "gpl-1.0",
+    "expected_license_expression_spdx": "GPL-1.0-only",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/gpl-2.0/LICENSE",
+    "expected_license_expression": "gpl-2.0",
+    "expected_license_expression_spdx": "GPL-2.0-only",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/gpl-2.0/index.js",
+    "expected_license_expression": "gpl-2.0",
+    "expected_license_expression_spdx": "GPL-2.0-only",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/gpl-3.0/LICENSE",
+    "expected_license_expression": "gpl-3.0",
+    "expected_license_expression_spdx": "GPL-3.0-only",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/gpl-3.0/index.js",
+    "expected_license_expression": "gpl-3.0",
+    "expected_license_expression_spdx": "GPL-3.0-only",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/lgpl-2.0/LICENSE",
+    "expected_license_expression": "lgpl-2.0",
+    "expected_license_expression_spdx": "LGPL-2.0-only",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/lgpl-2.0/index.js",
+    "expected_license_expression": "lgpl-2.0",
+    "expected_license_expression_spdx": "LGPL-2.0-only",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/lgpl-2.1/LICENSE",
+    "expected_license_expression": "lgpl-2.1",
+    "expected_license_expression_spdx": "LGPL-2.1-only",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/lgpl-2.1/index.js",
+    "expected_license_expression": "lgpl-2.1",
+    "expected_license_expression_spdx": "LGPL-2.1-only",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/lgpl-3.0/LICENSE",
+    "expected_license_expression": "lgpl-3.0 AND gpl-3.0",
+    "expected_license_expression_spdx": "LGPL-3.0-only AND GPL-3.0-only",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/lgpl-3.0/index.js",
+    "expected_license_expression": "lgpl-3.0",
+    "expected_license_expression_spdx": "LGPL-3.0-only",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/mpl-1.0/LICENSE",
+    "expected_license_expression": "mpl-1.0",
+    "expected_license_expression_spdx": "MPL-1.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/mpl-1.0/index.js",
+    "expected_license_expression": "mpl-1.0",
+    "expected_license_expression_spdx": "MPL-1.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/mpl-1.1/LICENSE",
+    "expected_license_expression": "mpl-1.1",
+    "expected_license_expression_spdx": "MPL-1.1",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/mpl-1.1/index.js",
+    "expected_license_expression": "mpl-1.1",
+    "expected_license_expression_spdx": "MPL-1.1",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/mpl-2.0/LICENSE",
+    "expected_license_expression": "mpl-2.0",
+    "expected_license_expression_spdx": "MPL-2.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/mpl-2.0/index.js",
+    "expected_license_expression": "mpl-2.0",
+    "expected_license_expression_spdx": "MPL-2.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/proprietary/LICENSE",
+    "expected_license_expression": null,
+    "expected_license_expression_spdx": null,
+    "expected_copyright_detected": true,
+    "note": "hand-written proprietary text, not SPDX-listed; ScanCode reports no license detection (expected, not a bug)."
+  },
+  {
+    "path": "licenses/proprietary/index.js",
+    "expected_license_expression": null,
+    "expected_license_expression_spdx": null,
+    "expected_copyright_detected": false,
+    "note": "SPDX header text is not a recognized SPDX identifier; ScanCode only reports a low-confidence license_clue (proprietary-license), not a formal detection. expected_license_expression stays null by design."
+  },
+  {
+    "path": "licenses/sspl-1.0/LICENSE",
+    "expected_license_expression": "mongodb-sspl-1.0",
+    "expected_license_expression_spdx": "SSPL-1.0",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/sspl-1.0/index.js",
+    "expected_license_expression": "mongodb-sspl-1.0",
+    "expected_license_expression_spdx": "SSPL-1.0",
+    "expected_copyright_detected": false
+  },
+  {
+    "path": "licenses/wtfpl/LICENSE",
+    "expected_license_expression": "wtfpl-2.0",
+    "expected_license_expression_spdx": "WTFPL",
+    "expected_copyright_detected": true
+  },
+  {
+    "path": "licenses/wtfpl/index.js",
+    "expected_license_expression": "wtfpl-2.0",
+    "expected_license_expression_spdx": "WTFPL",
+    "expected_copyright_detected": false
+  }
+]
