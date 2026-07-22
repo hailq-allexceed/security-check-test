@@ -12,6 +12,7 @@ app.get('/health', (req, res) => {
 });
 
 app.use(require('./routes/sql-ssrf'));
+app.use(require('./routes/info-leak'));
 
 app.listen(PORT, () => {
   console.log(`zap-cases app listening on http://localhost:${PORT}`);
