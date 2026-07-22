@@ -28,6 +28,21 @@ importers:
       config:
         specifier: 1.31.0
         version: 1.31.0
+      fake-agpl-3.0-lib:
+        specifier: file:./fixtures/fake-agpl-3.0
+        version: file:fixtures/fake-agpl-3.0
+      fake-gpl-3.0-lib:
+        specifier: file:./fixtures/fake-gpl-3.0
+        version: file:fixtures/fake-gpl-3.0
+      fake-mpl-2.0-lib:
+        specifier: file:./fixtures/fake-mpl-2.0
+        version: file:fixtures/fake-mpl-2.0
+      fake-proprietary-lib:
+        specifier: file:./fixtures/fake-proprietary
+        version: file:fixtures/fake-proprietary
+      fake-wtfpl-lib:
+        specifier: file:./fixtures/fake-wtfpl
+        version: file:fixtures/fake-wtfpl
       lodash:
         specifier: 4.17.15
         version: 4.17.15
@@ -615,6 +630,21 @@ packages:
   extsprintf@1.3.0:
     resolution: {integrity: sha512-11Ndz7Nv+mvAC1j0ktTa7fAb0vLyGGX+rMHNBYQviQDGU0Hw7lhctJANqbPhu9nV9/izT/IntTgZ7Im/9LJs9g==}
     engines: {'0': node >=0.6.0}
+
+  fake-agpl-3.0-lib@file:fixtures/fake-agpl-3.0:
+    resolution: {directory: fixtures/fake-agpl-3.0, type: directory}
+
+  fake-gpl-3.0-lib@file:fixtures/fake-gpl-3.0:
+    resolution: {directory: fixtures/fake-gpl-3.0, type: directory}
+
+  fake-mpl-2.0-lib@file:fixtures/fake-mpl-2.0:
+    resolution: {directory: fixtures/fake-mpl-2.0, type: directory}
+
+  fake-proprietary-lib@file:fixtures/fake-proprietary:
+    resolution: {directory: fixtures/fake-proprietary, type: directory}
+
+  fake-wtfpl-lib@file:fixtures/fake-wtfpl:
+    resolution: {directory: fixtures/fake-wtfpl, type: directory}
 
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
@@ -2396,6 +2426,16 @@ snapshots:
       - supports-color
 
   extsprintf@1.3.0: {}
+
+  fake-agpl-3.0-lib@file:fixtures/fake-agpl-3.0: {}
+
+  fake-gpl-3.0-lib@file:fixtures/fake-gpl-3.0: {}
+
+  fake-mpl-2.0-lib@file:fixtures/fake-mpl-2.0: {}
+
+  fake-proprietary-lib@file:fixtures/fake-proprietary: {}
+
+  fake-wtfpl-lib@file:fixtures/fake-wtfpl: {}
 
   fast-deep-equal@3.1.3: {}
 

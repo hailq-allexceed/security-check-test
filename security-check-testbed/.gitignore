@@ -1,0 +1,14 @@
+# trivy-cases/node_modules IS intentionally committed (NOT ignored here).
+# Reason (Task 7): the 5 fake license-fixture packages are linked via pnpm's
+# file: protocol. Empirically, pnpm-lock.yaml only records
+# `resolution: {directory: ..., type: directory}` for file: deps -- it does
+# NOT carry the `license` field from the fixture package.json into the
+# lockfile. Trivy's npm/pnpm filesystem analyzer reads installed
+# node_modules/*/package.json directly to detect licenses, so the real
+# node_modules tree must be present in the checked-out repo for Task 8's
+# license scan to see these fixtures. Do not add a node_modules ignore rule
+# for trivy-cases.
+
+# Fixture packages' own node_modules (none expected -- they have no deps --
+# but excluded defensively in case anyone runs npm/pnpm inside a fixture dir).
+trivy-cases/fixtures/*/node_modules

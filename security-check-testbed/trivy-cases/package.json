@@ -16,7 +16,12 @@
     "union-value": "1.0.1",
     "chalk": "2.4.2",
     "rc": "1.2.8",
-    "postcss-loader": "3.0.0"
+    "postcss-loader": "3.0.0",
+    "fake-gpl-3.0-lib": "file:./fixtures/fake-gpl-3.0",
+    "fake-agpl-3.0-lib": "file:./fixtures/fake-agpl-3.0",
+    "fake-mpl-2.0-lib": "file:./fixtures/fake-mpl-2.0",
+    "fake-wtfpl-lib": "file:./fixtures/fake-wtfpl",
+    "fake-proprietary-lib": "file:./fixtures/fake-proprietary"
   },
   "pnpm": {
     "overrides": {
