@@ -14,6 +14,7 @@
   { "pluginId": "30002", "alert": "Format String Error", "risk": "Medium", "url": "http://localhost:3003/fmt" },
   { "pluginId": "10058", "alert": "GET for POST", "risk": "Informational", "url": "http://localhost:3003/delete-user" },
   { "pluginId": "40035", "alert": "Hidden File Finder", "risk": "Medium", "url": "http://localhost:3003/config.old.bak" },
+  { "pluginId": "40035", "alert": "Hidden File Finder", "risk": "Medium", "url": "http://localhost:3003/.git/HEAD", "note": "engineered fallback route (git won't track a dir literally named .git) simulating a real .git/HEAD leak — see routes/info-leak.js" },
   { "pluginId": "90024", "alert": "Padding Oracle", "risk": "High", "url": "http://localhost:3003/decrypt" },
   { "pluginId": "40008", "alert": "Parameter Tampering", "risk": "Medium", "url": "http://localhost:3003/checkout" },
   { "pluginId": "6", "alert": "Path Traversal", "risk": "High", "url": "http://localhost:3003/files" },
