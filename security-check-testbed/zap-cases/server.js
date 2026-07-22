@@ -16,6 +16,7 @@ app.use(require('./routes/info-leak'));
 app.use(require('./routes/injection'));
 app.use(require('./routes/xss-content'));
 app.use(require('./routes/xml-based'));
+app.use(require('./routes/template-misc'));
 
 app.listen(PORT, () => {
   console.log(`zap-cases app listening on http://localhost:${PORT}`);
