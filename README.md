@@ -27,3 +27,22 @@ Toàn văn MIT/Apache-2.0/GPL-3.0 lấy nguyên bản từ SPDX license-list-dat
 gnu.org — không tự viết lại, tránh lỗi thiếu đoạn disclaimer làm tool detect
 sai/rớt confidence (xem bài học ở Trivy test trước đó: LICENSE bị cắt ngắn thì
 `trivy fs --license-full` không match).
+
+## Bộ mẫu false positive (nhắc tên license nhưng không phải khai báo)
+
+Thư mục `07-false-positive-non-license/` chứa các file vô tình có từ/cụm từ
+trùng với license format (SPDX id, "See LICENSE", tên MIT/GPL/Apache, URL
+license...) nhưng về ngữ nghĩa hoàn toàn KHÔNG phải là khai báo license của
+chính file/project đó. Dùng để kiểm tra tool có báo false positive không.
+
+| File | Bối cảnh gây nhầm | Vì sao không phải khai báo license |
+|---|---|---|
+| `license-plate.js` | từ "license" | Nghĩa là biển số xe, không liên quan bản quyền |
+| `mit-institution.py` | từ "MIT" | Viết tắt Massachusetts Institute of Technology, không phải MIT License |
+| `software-license-key.go` | từ "License", `ValidateLicense` | License key kích hoạt phần mềm thương mại, không phải license mã nguồn mở |
+| `third-party-license-comparison.md` | liệt kê MIT/Apache-2.0/GPL-3.0 | Ghi chú so sánh license của các thư viện THỨ BA đang cân nhắc, không khai báo license của chính project |
+| `spdx-parser-test.ts` | chuỗi SPDX expression (`MIT OR Apache-2.0`, `WITH Classpath-exception-2.0`) | Dữ liệu test cho hàm parser, không phải khai báo license của file test |
+| `changelog-relicense-history.md` | "Relicensed from GPL-3.0 to MIT" | Ghi chép lịch sử ở changelog, không phản ánh license hiện tại |
+| `tutorial-code-fence-example.md` | các dòng `SPDX-License-Identifier: ...` trong code fence | Ví dụ minh họa trong tài liệu hướng dẫn, không áp dụng cho chính file đó |
+| `fictional-dialogue.json` | "Unauthorized copying prohibited", "See LICENSE" | Lời thoại nhân vật trong game, không phải thông báo pháp lý |
+| `broken-link-checker-fixture.js` | URL `opensource.org/licenses/MIT` | Dữ liệu test cho link-checker, chỉ là 1 URL cần kiểm tra tồn tại, không phải khai báo license |

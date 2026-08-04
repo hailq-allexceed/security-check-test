@@ -1,0 +1,9 @@
+{
+  "comment": "Game NPC dialogue lines. These strings are in-game flavor text, not a real legal declaration.",
+  "dialogue": [
+    { "npc": "border-guard", "line": "Papers, please. Let me see your license and registration." },
+    { "npc": "smuggler", "line": "Unauthorized copying prohibited, the sign says. Never stopped me before." },
+    { "npc": "librarian", "line": "See LICENSE. That's what the ancient scroll says, right before the trap door." },
+    { "npc": "wizard", "line": "This spellbook is licensed under the Arcane Guild's terms, whatever that means." }
+  ]
+}
