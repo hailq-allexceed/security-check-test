@@ -1,0 +1,6 @@
+[package]
+name = "example-rust-crate"
+version = "0.1.0"
+edition = "2021"
+description = "Manifest sample declaring license via Cargo.toml SPDX expression"
+license = "MIT OR Apache-2.0"

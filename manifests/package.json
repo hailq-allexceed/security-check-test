@@ -1,0 +1,6 @@
+{
+  "name": "example-npm-package",
+  "version": "1.0.0",
+  "description": "Manifest sample declaring license via package.json \"license\" field",
+  "license": "MIT"
+}

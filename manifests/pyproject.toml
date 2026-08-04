@@ -1,0 +1,5 @@
+[project]
+name = "example-python-package"
+version = "1.0.0"
+description = "Manifest sample declaring license via pyproject.toml SPDX expression (PEP 639)"
+license = "MIT OR Apache-2.0"

@@ -1,0 +1,6 @@
+{
+    "name": "example/php-package",
+    "description": "Manifest sample declaring license via composer.json \"license\" field",
+    "type": "library",
+    "license": "MIT"
+}
